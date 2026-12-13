@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ars Aeterna — Société dédiée à la création</title>
+    <meta
+      name="description"
+      content="Ars Aeterna est une société dédiée à la création. Des outils exigeants pour les créatifs : Lux Obscura, Vox Aetherea, Via Infinita, Nix Stellata."
+    />
+    <meta name="theme-color" content="#090b0f" />
+    <meta property="og:title" content="Ars Aeterna — La lumière, le son, le trait, le grain" />
+    <meta
+      property="og:description"
+      content="Quatre logiciels pour écrire l’image, composer le son, tracer la forme, sculpter le grain. Des outils exigeants, directs, qui laissent l’esprit suivre l’imagination."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Ars Aeterna",
+        "description": "Société dédiée à la création. Des outils exigeants pour les créatifs : quatre produits pour écrire l’image, composer le son, tracer la forme, sculpter le grain.",
+        "brand": ["Lux Obscura", "Vox Aetherea", "Via Infinita", "Nix Stellata"]
+      }
+    </script>
+  </head>
+  <body id="haut">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="#haut" aria-label="Ars Aeterna — accueil">
+          <span class="brand__text"><span class="brand__wordmark">ARS·AETERNA</span><span class="brand__descriptor">Société dédiée à la création</span></span>
+        </a>
+
+        <nav class="nav" id="navigation" aria-label="Navigation principale">
+          <a class="nav__link" href="#suite"><span>01</span>La suite</a>
+          <a class="nav__link" href="#telechargements"><span>02</span>Téléchargements</a>
+          <a class="nav__link" href="#societe"><span>03</span>La société</a>
+          <a class="nav__link" href="#convictions"><span>04</span>Convictions</a>
+          <a class="nav__link" href="#contact"><span>05</span>Contact</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="button header__contact" href="#contact">Nous écrire <span class="button__arrow">→</span></a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+            aria-label="Ouvrir le menu"
+          >
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow" data-reveal>Ars Aeterna — société dédiée à la création</p>
+
+            <h1 class="hero__title hero__title--poem" data-reveal style="--delay: 60ms">
+              <span>La lumière,</span>
+              <span>le son,</span>
+              <span>le trait,</span>
+              <span>le grain<span class="dot">.</span></span>
+            </h1>
+
+            <p class="hero__lede" data-reveal style="--delay: 120ms">
+              Quatre logiciels pour écrire l’image, composer le son, tracer la forme,
+              sculpter le grain. Des outils exigeants, directs, qui laissent l’esprit suivre l’imagination.
+            </p>
+
+            <div class="hero__actions" data-reveal style="--delay: 180ms">
+              <a class="button button--gold" href="#suite">
+                Entrer dans la suite <span class="button__arrow">→</span>
+              </a>
+              <a class="button button--quiet" href="#societe">Lire le manifeste</a>
+            </div>
+
+            <div class="hero__meta" data-reveal style="--delay: 240ms">
+              <span>04 produits</span>
+              <span>Quatre territoires</span>
+              <span>L’esprit libre</span>
+            </div>
+          </div>
+
+          <figure class="composition" data-reveal style="--delay: 140ms">
+            <svg
+              class="composition__svg"
+              viewBox="0 0 600 720"
+              role="img"
+              aria-label="Composition abstraite : une lumière, une onde, un trait et un grain."
+            >
+              <defs>
+                <radialGradient id="halo" cx="28%" cy="24%" r="65%">
+                  <stop offset="0" stop-color="#f5e8bd" stop-opacity=".22" />
+                  <stop offset=".45" stop-color="#d7b06a" stop-opacity=".08" />
+                  <stop offset="1" stop-color="#090b0f" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#fff2cf" stop-opacity=".95" />
+                  <stop offset=".55" stop-color="#f5e8bd" stop-opacity=".55" />
+                  <stop offset="1" stop-color="#d7b06a" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#88a3b3" />
+                  <stop offset=".45" stop-color="#f5e8bd" />
+                  <stop offset=".75" stop-color="#c8a978" />
+                  <stop offset="1" stop-color="#aa9dc0" />
+                </linearGradient>
+                <radialGradient id="cool" cx="80%" cy="85%" r="60%">
+                  <stop offset="0" stop-color="#88a3b3" stop-opacity=".12" />
+                  <stop offset="1" stop-color="#090b0f" stop-opacity="0" />
+                </radialGradient>
+                <filter id="soft"><feGaussianBlur stdDeviation="14" /></filter>
+                <filter id="grain">
+                  <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch" />
+                  <feColorMatrix type="saturate" values="0" />
+                  <feComponentTransfer><feFuncA type="linear" slope=".045" /></feComponentTransfer>
+                </filter>
+              </defs>
+
+              <rect width="600" height="720" fill="#090b0f" />
+              <rect width="600" height="720" fill="url(#halo)" />
+              <rect width="600" height="720" fill="url(#cool)" />
+
+              <g class="comp-sun">
+                <circle cx="190" cy="205" r="128" fill="url(#sun)" filter="url(#soft)" opacity=".9" />
+                <circle cx="190" cy="205" r="78" fill="#f5e8bd" opacity=".18" />
+                <path d="M190 127a78 78 0 0 1 0 156Z" fill="#090b0f" opacity=".55" />
+                <circle cx="190" cy="205" r="78" fill="none" stroke="#f5e8bd" stroke-width=".8" opacity=".35" />
+              </g>
+
+              <g class="comp-wave" fill="none" stroke="url(#spectrum)" stroke-linecap="round">
+                <path d="M-30 420 C30 350 60 490 120 420 S210 350 270 420 S360 490 420 420 S510 350 570 420 S630 490 660 420" stroke-width="2" opacity=".85" />
+                <path d="M-30 438 C40 390 80 480 140 438 S230 390 290 438 S380 480 440 438 S530 390 590 438 S630 480 660 438" stroke-width=".9" opacity=".4" />
+              </g>
+
+              <g class="comp-loop" fill="none" stroke-linecap="round">
+                <path d="M70 610 C160 420 380 400 480 520 C560 620 420 710 320 630 C230 560 300 470 390 500 C480 530 520 600 470 650" stroke="#c8a978" stroke-width="1.5" opacity=".65" />
+                <path d="M120 570 C210 430 390 430 470 540" stroke="#f5e8bd" stroke-width=".9" opacity=".3" />
+              </g>
+
+              <g class="comp-dots" fill="#e5e7eb">
+                <circle cx="500" cy="120" r="1.5" opacity=".7" />
+                <circle cx="530" cy="150" r="1" opacity=".5" />
+                <circle cx="470" cy="170" r="2" fill="#d7b06a" opacity=".6" />
+                <circle cx="550" cy="190" r="1" opacity=".4" />
+                <circle cx="490" cy="210" r="1.2" opacity=".55" />
+                <circle cx="520" cy="230" r="1.8" fill="#88a3b3" opacity=".6" />
+                <circle cx="460" cy="250" r="1" opacity=".4" />
+                <circle cx="320" cy="160" r="1" fill="#f5e8bd" opacity=".55" />
+                <circle cx="340" cy="220" r="1.5" opacity=".45" />
+                <circle cx="300" cy="260" r="1" opacity=".35" />
+                <circle cx="350" cy="300" r="1" opacity=".4" />
+                <circle cx="400" cy="330" r="1" opacity=".35" />
+                <circle cx="440" cy="360" r="1.5" fill="#d7b06a" opacity=".55" />
+                <circle cx="520" cy="340" r="1" opacity=".4" />
+                <circle cx="560" cy="380" r="1.2" opacity=".5" />
+                <circle cx="470" cy="600" r="1.5" opacity=".65" />
+                <circle cx="510" cy="620" r="1" opacity=".45" />
+                <circle cx="550" cy="590" r="2" fill="#d7b06a" opacity=".6" />
+                <circle cx="530" cy="650" r="1" opacity=".4" />
+                <circle cx="490" cy="670" r="1.5" opacity=".55" />
+                <circle cx="450" cy="640" r="1" opacity=".35" />
+                <circle cx="570" cy="660" r="1" opacity=".4" />
+                <circle cx="80" cy="300" r="1" opacity=".35" />
+                <circle cx="60" cy="480" r="1" opacity=".3" />
+                <circle cx="100" cy="650" r="1.5" fill="#88a3b3" opacity=".45" />
+                <circle cx="180" cy="690" r="1" opacity=".35" />
+                <circle cx="250" cy="660" r="1.5" fill="#c8a978" opacity=".45" />
+                <circle cx="430" cy="590" r="1.6" opacity=".55" />
+                <circle cx="460" cy="560" r="1.2" fill="#d7b06a" opacity=".5" />
+                <circle cx="520" cy="570" r="1.8" opacity=".6" />
+                <circle cx="540" cy="610" r="1.2" opacity=".4" />
+                <circle cx="500" cy="640" r="2.2" fill="#d7b06a" opacity=".65" />
+                <circle cx="430" cy="680" r="1.5" fill="#88a3b3" opacity=".5" />
+                <circle cx="380" cy="620" r="1.2" opacity=".4" />
+                <circle cx="410" cy="660" r="1.8" opacity=".55" />
+              </g>
+
+              <rect width="600" height="720" filter="url(#grain)" opacity=".5" />
+            </svg>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="suite">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">01 / LA SUITE</span>
+            </div>
+            <div>
+              <h2 class="section-head__title">Quatre produits. Chacun pour sa spécialité.</h2>
+              <div class="section-head__body">
+                <p>
+                  L’image en mouvement, le son, le vecteur, le grain. Quatre terrains, quatre
+                  outils taillés pour leur métier. Pas de couteau suisse : chacun est pensé sans
+                  compromis.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="suite" data-reveal>
+            <a class="suite__row" href="produits/lux-obscura.html">
+              <span class="suite__index">01</span>
+              <img class="suite__mark" src="assets/products/lux-obscura.png" alt="" aria-hidden="true" decoding="async">
+              <span>
+                <span class="suite__name">Lux Obscura</span>
+                <span class="suite__desc">Monter, corriger, livrer. Sans quitter le récit.</span>
+              </span>
+              <span class="suite__meta">
+                <strong>Image en mouvement</strong>
+              </span>
+              <span class="suite__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="suite__row" href="produits/vox-aetherea.html">
+              <span class="suite__index">02</span>
+              <img class="suite__mark" src="assets/products/vox-aetherea.png" alt="" aria-hidden="true" decoding="async">
+              <span>
+                <span class="suite__name">Vox Aetherea</span>
+                <span class="suite__desc">Du premier take au master. Sans rupture.</span>
+              </span>
+              <span class="suite__meta">
+                <strong>Son &amp; musique</strong>
+              </span>
+              <span class="suite__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="suite__row" href="produits/via-infinita.html">
+              <span class="suite__index">03</span>
+              <img class="suite__mark" src="assets/products/via-infinita.png" alt="" aria-hidden="true" decoding="async">
+              <span>
+                <span class="suite__name">Via Infinita</span>
+                <span class="suite__desc">Le trait, le lettrage, la presse. Sans détour.</span>
+              </span>
+              <span class="suite__meta">
+                <strong>Illustration vectorielle</strong>
+              </span>
+              <span class="suite__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="suite__row" href="produits/nix-stellata.html">
+              <span class="suite__index">04</span>
+              <img class="suite__mark" src="assets/products/nix-stellata.png" alt="" aria-hidden="true" decoding="async">
+              <span>
+                <span class="suite__name">Nix Stellata</span>
+                <span class="suite__desc">Le grain, la couleur, la retouche. Avec précision.</span>
+              </span>
+              <span class="suite__meta">
+                <strong>Image matricielle</strong>
+              </span>
+              <span class="suite__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="telechargements">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">02 / TÉLÉCHARGEMENTS</span>
+            </div>
+            <div>
+              <h2 class="section-head__title">Les logiciels sont gratuits.</h2>
+              <div class="section-head__body">
+                <p>
+                  Téléchargez-les librement. Pour les projets qui demandent plus, nous proposons
+                  des services à la demande : accompagnement, formation, intégration, développement
+                  sur mesure.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="downloads" data-reveal>
+            <article class="download">
+              <img class="download__mark" src="assets/products/lux-obscura.png" alt="" aria-hidden="true" loading="lazy" />
+              <div class="download__body">
+                <h3 class="download__name">Lux Obscura</h3>
+                <p class="download__kind">Image en mouvement</p>
+              </div>
+              <a class="button download__link" href="#" data-download-pending="Lux Obscura">Télécharger <span class="button__arrow">↓</span></a>
+            </article>
+
+            <article class="download">
+              <img class="download__mark" src="assets/products/vox-aetherea.png" alt="" aria-hidden="true" loading="lazy" />
+              <div class="download__body">
+                <h3 class="download__name">Vox Aetherea</h3>
+                <p class="download__kind">Son &amp; musique</p>
+              </div>
+              <a class="button download__link" href="#" data-download-pending="Vox Aetherea">Télécharger <span class="button__arrow">↓</span></a>
+            </article>
+
+            <article class="download">
+              <img class="download__mark" src="assets/products/via-infinita.png" alt="" aria-hidden="true" loading="lazy" />
+              <div class="download__body">
+                <h3 class="download__name">Via Infinita</h3>
+                <p class="download__kind">Illustration vectorielle</p>
+              </div>
+              <a class="button download__link" href="#" data-download-pending="Via Infinita">Télécharger <span class="button__arrow">↓</span></a>
+            </article>
+
+            <article class="download">
+              <img class="download__mark" src="assets/products/nix-stellata.png" alt="" aria-hidden="true" loading="lazy" />
+              <div class="download__body">
+                <h3 class="download__name">Nix Stellata</h3>
+                <p class="download__kind">Image matricielle</p>
+              </div>
+              <a class="button download__link" href="#" data-download-pending="Nix Stellata">Télécharger <span class="button__arrow">↓</span></a>
+            </article>
+          </div>
+
+          <p class="downloads__note" data-download-status role="status">
+            Les liens directs seront publiés ici. En attendant, <a href="#contact">écrivez-nous</a>
+            pour recevoir la version qui vous intéresse.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="societe">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">03 / LA SOCIÉTÉ</span>
+            </div>
+            <div>
+              <h2 class="section-head__title">Penser, douter, trouver.</h2>
+              <div class="section-head__body">
+                <p>
+                  Ars Aeterna est une société dédiée à la création. Nous donnons aux créatifs des
+                  outils exigeants pour aller au bout de leurs idées.
+                </p>
+                <p>
+                  Un logiciel créatif n’est pas un formulaire. C’est un espace pour tester, rater,
+                  reprendre. Des outils qui répondent à la pensée et laissent l’esprit suivre l’imagination.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="manifesto" data-reveal>
+            <p class="manifesto__statement">
+              Un logiciel ne doit pas <em>créer à votre place.</em>
+            </p>
+            <div class="manifesto__body">
+              <p>
+                Il doit répondre, ouvrir, laisser passer l’idée. Rester disponible quand tout change, quand le logiciel évolue, quand la mode passe.
+              </p>
+              <p>
+                Une œuvre prend le temps qu’elle exige. L’outil doit le lui rendre. Nos applications
+                ne vous expliquent pas comment créer ; elles vous laissent le faire — vite,
+                précisément, sans vous interrompre.
+              </p>
+              <p>
+                Le nom dit une chose simple : <strong>une œuvre survit à l’outil qui l’a vue
+                naître.</strong> Nous concevons pour ce moment-là — des idées qui restent vivantes,
+                des choix qui restent justes.
+              </p>
+              <p>
+                Quatre applications ne suffisent pas à faire une suite. Nous construisons une
+                cohérence : quatre produits, une même intention, une même attention au détail —
+                assez libres pour laisser chaque métier vivre, assez précis pour que l’ensemble
+                tienne.
+              </p>
+              <span class="manifesto__signature">Ars Aeterna — société dédiée à la création</span>
+            </div>
+          </div>
+
+          <div class="subsection" id="lexique">
+            <div class="section-head" data-reveal>
+              <div class="section-head__aside">
+                <span class="section-head__index">LEXIQUE</span>
+              </div>
+              <div>
+                <h2 class="section-head__title">Une langue qui ne meurt pas.</h2>
+                <div class="section-head__body">
+                  <p>
+                    Le latin n’est pas une langue morte : c’est une langue qui a traversé les
+                    siècles sans perdre sa force. L’art, lui non plus, ne vieillit pas. Il change
+                    de forme, de support, de vitesse — mais il reste un langage vivant. Nos noms
+                    s’inscrivent dans cette idée : dire la lumière, le son, le chemin et le pixel,
+                    cette neige de points, avec des mots qui ont déjà traversé le temps.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lexicon" data-reveal>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Ars</span>
+                <span class="lexicon__meaning">Art, métier, habileté.<small>La société</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Aeterna</span>
+                <span class="lexicon__meaning">Qui demeure.<small>Ce qui reste</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Lux</span>
+                <span class="lexicon__meaning">Lumière.<small>Image en mouvement — 01</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Obscura</span>
+                <span class="lexicon__meaning">Sombre, cachée.<small>La chambre de montage</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Vox</span>
+                <span class="lexicon__meaning">Voix.<small>Son &amp; musique — 02</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Aetherea</span>
+                <span class="lexicon__meaning">Éthérée, céleste.<small>Ce qui se propage</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Via</span>
+                <span class="lexicon__meaning">Chemin, voie.<small>Illustration vectorielle — 03</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Infinita</span>
+                <span class="lexicon__meaning">Infinie.<small>Le trait qui ne s’arrête pas</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Nix</span>
+                <span class="lexicon__meaning">Neige.<small>Image matricielle — 04</small></span>
+              </div>
+              <div class="lexicon__entry">
+                <span class="lexicon__term">Stellata</span>
+                <span class="lexicon__meaning">Étoilée.<small>Le pixel comme cristal</small></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="convictions">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">04 / CONVICTIONS</span>
+            </div>
+            <div>
+              <h2 class="section-head__title">Ce qui ne se négocie pas.</h2>
+              <div class="section-head__body">
+                <p>
+                  Quatre lignes rouges. Elles définissent notre manière de travailler.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="principles" data-reveal>
+            <article class="principle">
+              <span class="principle__index">01</span>
+              <div>
+                <h3 class="principle__title">La liberté</h3>
+                <p class="principle__body">
+                  Créer sans demander la permission. L’outil suit votre rythme et s’efface quand
+                  l’idée prend le dessus.
+                </p>
+              </div>
+            </article>
+            <article class="principle">
+              <span class="principle__index">02</span>
+              <div>
+                <h3 class="principle__title">La clarté</h3>
+                <p class="principle__body">
+                  Rien ne se fait dans votre dos. Chaque action est nommée, chaque limite dite.
+                  L’assistance propose ; vous décidez.
+                </p>
+              </div>
+            </article>
+            <article class="principle">
+              <span class="principle__index">03</span>
+              <div>
+                <h3 class="principle__title">L’exigence</h3>
+                <p class="principle__body">
+                  Rien n’est laissé au hasard : chaque promesse est éprouvée avant d’être tenue. La
+                  précision se voit dans l’usage, jamais dans le discours.
+                </p>
+              </div>
+            </article>
+            <article class="principle">
+              <span class="principle__index">04</span>
+              <div>
+                <h3 class="principle__title">L’élan</h3>
+                <p class="principle__body">
+                  L’outil se fond derrière l’idée. Nous traquons les frictions, les attentes et les
+                  détours inutiles — et la curiosité passe avant l’habitude.
+                </p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">05 / CONTACT</span>
+            </div>
+            <div>
+              <h2 class="section-head__title">En quoi pouvons-nous vous aider ?</h2>
+              <div class="section-head__body">
+                <p>
+                  Un projet, une question, une hésitation ? Dites-nous où vous en êtes ; nous vous
+                  répondons.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-grid" data-reveal>
+            <div class="contact-aside">
+              <p class="contact-kicker">La société</p>
+              <p class="contact-lead">Au service de celles et ceux qui créent.</p>
+              <a class="contact-mail" href="mailto:bonjour@ars-aeterna.studio">bonjour@ars-aeterna.studio</a>
+              <p class="contact-note">
+                Le formulaire ouvre votre logiciel de messagerie : vous confirmez l’envoi. Aucune
+                donnée n’est stockée sur ce site.
+              </p>
+            </div>
+
+            <form class="contact-form" data-contact-form>
+              <div class="field">
+                <label for="contact-name">Votre nom</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="contact-email">Votre courriel</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="contact-message">Votre message</label>
+                <textarea id="contact-message" name="message" rows="7" required></textarea>
+              </div>
+              <button class="button button--gold" type="submit">
+                Envoyer le message <span class="button__arrow">→</span>
+              </button>
+              <p class="form-status" data-contact-status role="status"></p>
+              <noscript>
+                <p class="form-note">
+                  JavaScript est désactivé. Écrivez directement à
+                  <a href="mailto:bonjour@ars-aeterna.studio">bonjour@ars-aeterna.studio</a>.
+                </p>
+              </noscript>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="#haut" aria-label="Ars Aeterna — accueil">
+              <span class="brand__text"><span class="brand__wordmark">ARS·AETERNA</span><span class="brand__descriptor">Société dédiée à la création</span></span>
+            </a>
+            <p class="footer__statement">
+              Des logiciels pour écrire l’image, composer le son, tracer la forme, sculpter le grain. Quatre produits. Aucun détour.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h2>La suite</h2>
+            <ul>
+              <li><a href="produits/lux-obscura.html">Lux Obscura</a></li>
+              <li><a href="produits/vox-aetherea.html">Vox Aetherea</a></li>
+              <li><a href="produits/via-infinita.html">Via Infinita</a></li>
+              <li><a href="produits/nix-stellata.html">Nix Stellata</a></li>
+              <li><a href="#telechargements">Téléchargements</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h2>La société</h2>
+            <ul>
+              <li><a href="#societe">Manifeste</a></li>
+              <li><a href="#lexique">Lexique</a></li>
+              <li><a href="#convictions">Convictions</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h2>Informations</h2>
+            <ul>
+              <li><a href="confidentialite.html">Confidentialité</a></li>
+              <li><a href="mentions-legales.html">Mentions légales</a></li>
+              <li><a href="#haut">Haut de page</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© <span data-year>2026</span> Ars Aeterna</span>
+          <span>La création, sans détour · Fait pour créer</span>
+          <a href="#haut">Haut de page ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
