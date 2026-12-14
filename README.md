@@ -44,7 +44,7 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   ├── site.js                # navigation, révélation, contact, horloge locale
 │   ├── products/              # icônes officielles des quatre produits
 │   ├── video/
-│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 10 s, boucle
+│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 16 s, boucle
 │   │   └── ars-aeterna-poster.jpg
 │   ├── favicon.svg
 │   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
@@ -71,7 +71,7 @@ La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et le
 
 ## Le film
 
-Le héros intègre un film d’identité de 10 secondes, en boucle : `assets/video/ars-aeterna.mp4`.
+Le héros intègre un film d’identité de 16 secondes, en boucle : `assets/video/ars-aeterna.mp4`.
 
 - `ARS` se forme en grains, se lisse, `AETERNA` s’allume en même temps ; la suite des quatre produits apparaît en pied.
 - Le film est muet, joué automatiquement, en boucle, avec un bouton `Pause` / `Lecture`.

@@ -6,7 +6,7 @@ derrière une vague de lumière pendant que `AETERNA` s'allume en même temps. L
 apparaissent ensuite en pied, sur une seule ligne. Les deux mots se complètent ensemble.
 
 Vidéo de référence (aperçu basse résolution) : `assets/video/ars-aeterna.mp4`.
-Version web : 1280 × 720, 30 fps, 10 s. Le master se rend en 1600 × 900.
+Version web : 1280 × 720, 30 fps, 16 s. Le master se rend en 1600 × 900.
 
 ## Prompt technique (régénération à l'identique)
 
@@ -15,9 +15,9 @@ Régénère à l'identique le film de logo « ARS / AETERNA » décrit ci-dessou
 Vidéo de référence : assets/video/ars-aeterna.mp4
 
 LIVRABLE
-- MP4 H.264, 1600 × 900, 30 fps, 10,000 s, yuv420p, faststart, sans audio.
+- MP4 H.264, 1600 × 900, 30 fps, 16,000 s, yuv420p, faststart, sans audio.
 - Rendu image par image, déterministe : même seed = mêmes images.
-- 300 images, puis ffmpeg -framerate 30 -c:v libx264 -crf 17 -pix_fmt yuv420p -movflags +faststart.
+- 480 images, puis ffmpeg -framerate 30 -c:v libx264 -crf 17 -pix_fmt yuv420p -movflags +faststart.
 
 INTERDITS
 - Aucune icône produit (surtout pas le disque éclipsé de Lux Obscura).
@@ -50,9 +50,9 @@ CADRE
 - 230 étoiles fixes, 0,4–1,4 px, alpha 5–30 %.
 - Vignette : radial (800, 420), 300 → 980, noir 56 % aux bords.
 - Grain fixe : 6 000 pixels, alpha 0,8–2,8 %.
-- Caméra : très lent travelling optique, échelle 1,021 → 1,004 sur 10 s, pas de translation.
+- Caméra : très lent travelling optique, échelle 1,021 → 1,004 sur 16 s, pas de translation.
 
-ARS — LA NUÉE QUI TOURBILLONNE, S'AGGLUTINE, PUIS SE LISSE (0 → ≈ 6,55 s)
+ARS — LA NUÉE QUI TOURBILLONNE, S'AGGLUTINE, PUIS SE LISSE (0 → ≈ 10,10 s)
 
 A. Agglutination
 - Le mot est un semis de grains échantillonnés sur la forme des glyphes Cinzel :
@@ -64,8 +64,8 @@ A. Agglutination
   ont déjà la couleur du texte final.
 - Position de départ autour de sa cible : distance (80–640 px) × (0,55 + 0,85 z),
   répartition anisotrope (× 1,35 en x, × 0,7 en y).
-- Délai par grain = 0,45 + bruit 2D (fréquence 0,006) × 0,85 + aléatoire 0–0,30
-  + (1 - z) × 0,15 ; durée 2,05–2,50 s ; easing décéléré : k = 1 - (1 - raw)^2,15.
+- Délai par grain = 0,60 + bruit 2D (fréquence 0,006) × 0,95 + aléatoire 0–0,35
+  + (1 - z) × 0,15 ; durée 3,00–3,50 s ; easing décéléré : k = 1 - (1 - raw)^2,15.
 - Tourbillon : rotation autour de (800, 360) d'un angle
   (0,50 × (1 - k) + 0,025 × sin(t × 0,28 + phase)) × spin,
   spin ∈ ±[0,7 ; 1,2].
@@ -76,11 +76,11 @@ A. Agglutination
 - Seeds : 0x3B1F pour les grains, 0xA55E7 pour le décor.
 
 B. Lissage (vague de lumière, pas de balayage)
-- Une vague de lumière traverse le mot de gauche à droite entre 3,80 et 5,80 s
-  (durée 2,0 s, easing cubic out d'exposant 1,4 : le front part immédiatement, puis se pose).
+- Une vague de lumière traverse le mot de gauche à droite entre 6,10 et 10,10 s
+  (durée 4,0 s, easing cubic out d'exposant 1,4 : le front part immédiatement, puis se pose).
   Elle démarre avant que les derniers grains soient posés : le lissage et
   l'agglutination se chevauchent, sans temps mort visible. Ce n'est pas une ligne : une respiration elliptique très douce,
-  ≈ 187 × 510 px, crème à 8,5 %, accompagne le front.
+  ≈ 230 × 630 px, crème à 9,5 %, accompagne le front.
 - Le masque de la forme pleine a un bord doux de 160 px (de front - 140 px à front + 20 px).
 - La forme pleine est dessinée **sous** les grains ; le halo de polissage passe **au-dessus**
   des grains. On voit donc les grains s'éteindre dans la lumière, pas un wipe.
@@ -91,12 +91,12 @@ B. Lissage (vague de lumière, pas de balayage)
   alpha du grain = 1 - smoothstep(cible.x - 60 ; cible.x + 180 ; front).
 - Remplissage : Cinzel 400, 268 px, dégradé horizontal #fff6da → #f5e8bd → #d7b06a ;
   halo : shadowColor rgba(245,232,189,.20), blur 18 px.
-- À 5,80 s, ARS est parfaitement net, sans aucun point, aussi propre que AETERNA.
+- À 10,10 s, ARS est parfaitement net, sans aucun point, aussi propre que AETERNA.
 
-AETERNA — LA LUMIÈRE QUI TRACE (3,80 → ≈ 5,80 s)
-- Le mot s'allume en même temps que ARS : même départ à 3,80 s, même fin à 5,80 s.
+AETERNA — LA LUMIÈRE QUI TRACE (6,10 → ≈ 10,10 s)
+- Le mot s'allume en même temps que ARS : même départ à 6,10 s, même fin à 10,10 s.
 - Il apparaît progressivement derrière une lame de lumière verticale
-  qui balaie de gauche à droite en 2,0 s.
+  qui balaie de gauche à droite en 4,0 s.
 - Lame : 2 px, dégradé vertical transparent → rgba(255,246,218,.42) → transparent.
 - Elle tremble à peine : translation verticale ± 1,4 px et rotation ± 0,02 rad
   selon une sinusoïde lente ; le halo au bout respire.
@@ -105,34 +105,34 @@ AETERNA — LA LUMIÈRE QUI TRACE (3,80 → ≈ 5,80 s)
   halo shadowBlur 8, opacité finale ≈ 0,95.
 - Aucune poussière sur AETERNA.
 
-PIED PRODUITS (5,90 → 7,05 s)
+PIED PRODUITS (10,25 → 11,90 s)
 - Après que les deux mots sont allumés, le filet se déploie du centre vers les bords
-  (largeur 0 → 600 px, 5,90–6,45 s).
-- Puis la ligne des quatre produits apparaît en fondu (6,30–7,05 s),
+  (largeur 0 → 600 px, 10,25–11,10 s).
+- Puis la ligne des quatre produits apparaît en fondu (10,80–11,90 s),
   avec une tiny translation verticale de 5 px vers le haut.
 - Une seule ligne, pas quatre blocs : LUX OBSCURA · VOX AETHEREA · VIA INFINITA · NIX STELLATA.
 - Space Mono 15 px, interlettrage 3,3 px, rgba(170,169,164,.62).
 - Aucune autre ligne : pas de « société dédiée à la création ».
 
 MOUVEMENT ET VIE (sur toute la durée)
-- Lent travelling optique de 1,021 à 1,004 sur 10 s.
+- Lent travelling optique de 1,021 à 1,004 sur 16 s.
 - Le halo chaud respire, les poussières ambiantes dérivent lentement.
-- Un passage de lumière très doux traverse le lockup de 7,2 à 8,5 s (≈ 4,5 % d'alpha).
+- Un passage de lumière très doux traverse le lockup de 12,2 à 13,8 s (≈ 4,5 % d'alpha).
 - Pas de temps mort figé : même pendant les tenues, quelque chose respire.
 
-FIN (7,05 → 10 s)
+FIN (11,90 → 16 s)
 - Tenue du lockup complet (maison + pied produits).
-- Fondu d'entrée 0–0,55 s ; fondu de sortie 9,55–10 s vers #06070a.
+- Fondu d'entrée 0–1,0 s ; fondu de sortie 15,0–16,0 s vers #06070a.
 - Boucle propre : première et dernière image noires.
 
 CRITÈRES D'ACCEPTATION
 - À 2 s : la nuée tourne et se contracte.
-- À 3,6 s : ARS se lit en grain, en écriture serif, par paquets irréguliers.
-- À 4,0 s : le lissage a déjà commencé alors que les derniers grains se posent ;
+- À 5 s : ARS se lit en grain, en écriture serif, par paquets de pixels.
+- À 6,8 s : le lissage a déjà commencé alors que les derniers grains se posent ;
   AETERNA s'allume en dessous — le grain et le mot propre se chevauchent.
-- À 5,80 s : ARS et AETERNA se complètent ensemble ; ARS est net, sans aucun point.
-- À 7,05 s : le pied produits est en place, une seule ligne, sans autre mention.
-- À 9 s : ARS lissé + AETERNA + les quatre produits, centrés.
+- À 10,10 s : ARS et AETERNA se complètent ensemble ; ARS est net, sans aucun point.
+- À 11,90 s : le pied produits est en place, une seule ligne, sans autre mention.
+- À 14 s : ARS lissé + AETERNA + les quatre produits, centrés.
 - Aucun produit représenté par son icône, aucune ligne de balayage visible.
 ```
 
@@ -141,7 +141,7 @@ CRITÈRES D'ACCEPTATION
 Pour Sora, Veo, Kling, etc. — le rendu sera une interprétation, pas une reproduction exacte.
 
 ```text
-A 10-second silent cinematic logo ident, 16:9, pure near-black night (#07080b),
+A 16-second silent cinematic logo ident, 16:9, pure near-black night (#07080b),
 with a very slow, almost imperceptible optical push-in.
 A cloud of tiny champagne-gold squares — like pixels of dust — drifts and slowly swirls in the dark,
 then agglomerates in uneven clusters until the word "ARS" condenses out of them. The letters are set
