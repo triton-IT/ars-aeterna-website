@@ -13,6 +13,14 @@
 }
 
 @font-face {
+  font-family: "Cinzel";
+  src: url("fonts/cinzel-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Space Mono";
   src: url("fonts/space-mono-700.woff2") format("woff2");
   font-weight: 700;
@@ -322,10 +330,10 @@ ol {
 
 .brand__wordmark {
   color: var(--gold-deep);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.4em;
+  font-family: "Cinzel", var(--font-mono);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
   line-height: 1.1;
   transition: color 0.18s var(--ease);
 }
@@ -796,93 +804,104 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   Hero composition
+   Hero film
    -------------------------------------------------------------------------- */
 
-.composition {
-  position: relative;
+.film {
   width: 100%;
   max-width: 560px;
   margin-left: auto;
+}
+
+.film__frame {
+  position: relative;
   aspect-ratio: 5 / 6;
   overflow: hidden;
   border: 1px solid rgba(118, 126, 139, 0.28);
-  background: #090b0f;
+  background: #07080b;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
 }
 
-.composition__svg {
+.film__video {
   display: block;
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
-.comp-sun {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: breathe 16s ease-in-out infinite;
+.film__poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 1;
+  transition: opacity 0.35s var(--ease);
+  pointer-events: none;
 }
 
-.comp-wave path {
-  stroke-dasharray: 1200;
-  stroke-dashoffset: 1200;
-  animation: draw 3.4s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+.film.is-started .film__poster {
+  opacity: 0;
 }
 
-.comp-wave path:nth-child(2) {
-  animation-delay: 0.35s;
+.film__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 10px;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
-.comp-loop {
-  animation: drift 22s ease-in-out infinite;
+.film__toggle {
+  display: none;
+  padding: 2px 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: none;
+  color: var(--gold-deep);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  transition: color 0.18s var(--ease), border-color 0.18s var(--ease);
 }
 
-.comp-dots {
-  animation: shimmer 9s ease-in-out infinite;
+.js .film__toggle {
+  display: inline-flex;
 }
 
-@keyframes breathe {
-  0%,
-  100% {
-    opacity: 0.9;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.035);
-  }
-}
-
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-@keyframes drift {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-  50% {
-    transform: translate3d(0, -8px, 0);
-  }
-}
-
-@keyframes shimmer {
-  0%,
-  100% {
-    opacity: 0.65;
-  }
-  50% {
-    opacity: 0.95;
-  }
+.film__toggle:hover,
+.film__toggle:focus-visible {
+  color: var(--gold-active);
+  border-bottom-color: currentColor;
 }
 
 @media (max-width: 900px) {
-  .composition {
+  .film {
     max-width: 520px;
     margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film__video {
+    display: none;
+  }
+
+  .film__poster,
+  .film.is-started .film__poster {
+    opacity: 1;
+  }
+
+  .js .film__toggle {
+    display: none;
   }
 }
 
@@ -1706,7 +1725,7 @@ section[id],
 }
 
 .footer__brand .brand__wordmark {
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .footer__statement {

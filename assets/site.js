@@ -120,6 +120,82 @@
     });
   }
 
+  /* Film ---------------------------------------------------------------- */
+  const film = document.querySelector("[data-film]");
+  const filmToggle = document.querySelector("[data-film-toggle]");
+
+  if (film) {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let userPaused = false;
+
+    const setFilmLabel = (playing) => {
+      if (!filmToggle) return;
+      filmToggle.textContent = playing ? "Pause" : "Lecture";
+      filmToggle.setAttribute(
+        "aria-label",
+        playing ? "Mettre le film en pause" : "Lire le film",
+      );
+    };
+
+    const playFilm = () => {
+      film.play().then(
+        () => {
+          userPaused = false;
+        },
+        () => {},
+      );
+    };
+
+    filmToggle?.addEventListener("click", () => {
+      if (film.paused) {
+        playFilm();
+      } else {
+        userPaused = true;
+        film.pause();
+      }
+    });
+
+    const filmFigure = film.closest(".film");
+
+    film.addEventListener("play", () => setFilmLabel(true));
+    film.addEventListener("timeupdate", () => {
+      if (film.currentTime > 0.55) filmFigure?.classList.add("is-started");
+    });
+    film.addEventListener("pause", () => setFilmLabel(false));
+    setFilmLabel(!film.paused);
+
+    if (reducedMotion.matches) {
+      film.pause();
+      setFilmLabel(false);
+    } else {
+      playFilm();
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) {
+              film.pause();
+            } else if (!userPaused && !reducedMotion.matches) {
+              playFilm();
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+      observer.observe(film);
+    }
+
+    reducedMotion.addEventListener?.("change", (event) => {
+      if (event.matches) {
+        userPaused = true;
+        film.pause();
+        setFilmLabel(false);
+      }
+    });
+  }
+
   /* Reveal ---------------------------------------------------------------- */
   const targets = [...document.querySelectorAll("[data-reveal]")];
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

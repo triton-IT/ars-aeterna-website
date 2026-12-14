@@ -94,103 +94,32 @@
             </div>
           </div>
 
-          <figure class="composition" data-reveal style="--delay: 140ms">
-            <svg
-              class="composition__svg"
-              viewBox="0 0 600 720"
-              role="img"
-              aria-label="Composition abstraite : une lumière, une onde, un trait et un grain."
-            >
-              <defs>
-                <radialGradient id="halo" cx="28%" cy="24%" r="65%">
-                  <stop offset="0" stop-color="#f5e8bd" stop-opacity=".22" />
-                  <stop offset=".45" stop-color="#d7b06a" stop-opacity=".08" />
-                  <stop offset="1" stop-color="#090b0f" stop-opacity="0" />
-                </radialGradient>
-                <radialGradient id="sun" cx="50%" cy="50%" r="50%">
-                  <stop offset="0" stop-color="#fff2cf" stop-opacity=".95" />
-                  <stop offset=".55" stop-color="#f5e8bd" stop-opacity=".55" />
-                  <stop offset="1" stop-color="#d7b06a" stop-opacity="0" />
-                </radialGradient>
-                <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#88a3b3" />
-                  <stop offset=".45" stop-color="#f5e8bd" />
-                  <stop offset=".75" stop-color="#c8a978" />
-                  <stop offset="1" stop-color="#aa9dc0" />
-                </linearGradient>
-                <radialGradient id="cool" cx="80%" cy="85%" r="60%">
-                  <stop offset="0" stop-color="#88a3b3" stop-opacity=".12" />
-                  <stop offset="1" stop-color="#090b0f" stop-opacity="0" />
-                </radialGradient>
-                <filter id="soft"><feGaussianBlur stdDeviation="14" /></filter>
-                <filter id="grain">
-                  <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch" />
-                  <feColorMatrix type="saturate" values="0" />
-                  <feComponentTransfer><feFuncA type="linear" slope=".045" /></feComponentTransfer>
-                </filter>
-              </defs>
-
-              <rect width="600" height="720" fill="#090b0f" />
-              <rect width="600" height="720" fill="url(#halo)" />
-              <rect width="600" height="720" fill="url(#cool)" />
-
-              <g class="comp-sun">
-                <circle cx="190" cy="205" r="128" fill="url(#sun)" filter="url(#soft)" opacity=".9" />
-                <circle cx="190" cy="205" r="78" fill="#f5e8bd" opacity=".18" />
-                <path d="M190 127a78 78 0 0 1 0 156Z" fill="#090b0f" opacity=".55" />
-                <circle cx="190" cy="205" r="78" fill="none" stroke="#f5e8bd" stroke-width=".8" opacity=".35" />
-              </g>
-
-              <g class="comp-wave" fill="none" stroke="url(#spectrum)" stroke-linecap="round">
-                <path d="M-30 420 C30 350 60 490 120 420 S210 350 270 420 S360 490 420 420 S510 350 570 420 S630 490 660 420" stroke-width="2" opacity=".85" />
-                <path d="M-30 438 C40 390 80 480 140 438 S230 390 290 438 S380 480 440 438 S530 390 590 438 S630 480 660 438" stroke-width=".9" opacity=".4" />
-              </g>
-
-              <g class="comp-loop" fill="none" stroke-linecap="round">
-                <path d="M70 610 C160 420 380 400 480 520 C560 620 420 710 320 630 C230 560 300 470 390 500 C480 530 520 600 470 650" stroke="#c8a978" stroke-width="1.5" opacity=".65" />
-                <path d="M120 570 C210 430 390 430 470 540" stroke="#f5e8bd" stroke-width=".9" opacity=".3" />
-              </g>
-
-              <g class="comp-dots" fill="#e5e7eb">
-                <circle cx="500" cy="120" r="1.5" opacity=".7" />
-                <circle cx="530" cy="150" r="1" opacity=".5" />
-                <circle cx="470" cy="170" r="2" fill="#d7b06a" opacity=".6" />
-                <circle cx="550" cy="190" r="1" opacity=".4" />
-                <circle cx="490" cy="210" r="1.2" opacity=".55" />
-                <circle cx="520" cy="230" r="1.8" fill="#88a3b3" opacity=".6" />
-                <circle cx="460" cy="250" r="1" opacity=".4" />
-                <circle cx="320" cy="160" r="1" fill="#f5e8bd" opacity=".55" />
-                <circle cx="340" cy="220" r="1.5" opacity=".45" />
-                <circle cx="300" cy="260" r="1" opacity=".35" />
-                <circle cx="350" cy="300" r="1" opacity=".4" />
-                <circle cx="400" cy="330" r="1" opacity=".35" />
-                <circle cx="440" cy="360" r="1.5" fill="#d7b06a" opacity=".55" />
-                <circle cx="520" cy="340" r="1" opacity=".4" />
-                <circle cx="560" cy="380" r="1.2" opacity=".5" />
-                <circle cx="470" cy="600" r="1.5" opacity=".65" />
-                <circle cx="510" cy="620" r="1" opacity=".45" />
-                <circle cx="550" cy="590" r="2" fill="#d7b06a" opacity=".6" />
-                <circle cx="530" cy="650" r="1" opacity=".4" />
-                <circle cx="490" cy="670" r="1.5" opacity=".55" />
-                <circle cx="450" cy="640" r="1" opacity=".35" />
-                <circle cx="570" cy="660" r="1" opacity=".4" />
-                <circle cx="80" cy="300" r="1" opacity=".35" />
-                <circle cx="60" cy="480" r="1" opacity=".3" />
-                <circle cx="100" cy="650" r="1.5" fill="#88a3b3" opacity=".45" />
-                <circle cx="180" cy="690" r="1" opacity=".35" />
-                <circle cx="250" cy="660" r="1.5" fill="#c8a978" opacity=".45" />
-                <circle cx="430" cy="590" r="1.6" opacity=".55" />
-                <circle cx="460" cy="560" r="1.2" fill="#d7b06a" opacity=".5" />
-                <circle cx="520" cy="570" r="1.8" opacity=".6" />
-                <circle cx="540" cy="610" r="1.2" opacity=".4" />
-                <circle cx="500" cy="640" r="2.2" fill="#d7b06a" opacity=".65" />
-                <circle cx="430" cy="680" r="1.5" fill="#88a3b3" opacity=".5" />
-                <circle cx="380" cy="620" r="1.2" opacity=".4" />
-                <circle cx="410" cy="660" r="1.8" opacity=".55" />
-              </g>
-
-              <rect width="600" height="720" filter="url(#grain)" opacity=".5" />
-            </svg>
+          <figure class="film" data-reveal style="--delay: 140ms">
+            <div class="film__frame">
+              <video
+                class="film__video"
+                data-film
+                src="assets/video/ars-aeterna.mp4"
+                poster="assets/video/ars-aeterna-poster.jpg"
+                width="1280"
+                height="720"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="Film d’identité Ars Aeterna : ARS se forme en grains puis se lisse, AETERNA s’allume, la suite des quatre produits apparaît."
+              ></video>
+              <img
+                class="film__poster"
+                src="assets/video/ars-aeterna-poster.jpg"
+                alt=""
+                aria-hidden="true"
+              >
+            </div>
+            <figcaption class="film__caption">
+              <span>Film d’identité — 10 s, boucle<span class="sr-only"> : ARS se forme en grains, se lisse, AETERNA s’allume, puis la suite des quatre produits apparaît.</span></span>
+              <button class="film__toggle" type="button" data-film-toggle aria-label="Mettre le film en pause">Pause</button>
+            </figcaption>
           </figure>
         </div>
       </section>

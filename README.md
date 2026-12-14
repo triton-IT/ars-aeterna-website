@@ -43,10 +43,14 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   ├── site.css               # tokens + mise en page
 │   ├── site.js                # navigation, révélation, contact, horloge locale
 │   ├── products/              # icônes officielles des quatre produits
+│   ├── video/
+│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 10 s, boucle
+│   │   └── ars-aeterna-poster.jpg
 │   ├── favicon.svg
-│   └── fonts/                 # Space Mono (SIL OFL)
+│   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
 └── docs/
-    └── opus-positionnement.md # proposition Opus
+    ├── opus-positionnement.md # proposition Opus
+    └── prompt-video-logo.md   # prompt de régénération du film
 ```
 
 ## Identité
@@ -57,12 +61,24 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - or champagne `#f5e8bd`, or profond `#d7b06a` ;
 - gris chauds pour le texte secondaire ;
 - angles nets, filets fins, ombres sobres ;
+- `Cinzel` pour le wordmark, en cohérence avec le film ;
 - `Space Mono` pour les étiquettes, index et données ;
 - grandes compositions typographiques, or réservé aux accents et aux états.
 
-Le wordmark `ARS·AETERNA` reprend la typographie du splash du design system. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de marque n’a été redessiné. Le favicon est typographique (`ARS`) en attendant un éventuel favicon officiel.
+Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL), la même police que le film. Il s’écarte volontairement du wordmark mono du splash du design system pour aligner le site sur le film ; Space Mono reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de marque n’a été redessiné. Le favicon reste typographique (`ARS`, en mono) en attendant un éventuel favicon officiel.
 
 La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et les tokens dans `ars-aeterna-design-system/packages/design-system/src/tokens/tokens.css`.
+
+## Le film
+
+Le héros intègre un film d’identité de 10 secondes, en boucle : `assets/video/ars-aeterna.mp4`.
+
+- `ARS` se forme en grains, se lisse, `AETERNA` s’allume en même temps ; la suite des quatre produits apparaît en pied.
+- Le film est muet, joué automatiquement, en boucle, avec un bouton `Pause` / `Lecture`.
+- Le cadre du héros est vertical (5:6) : la vidéo 16:9 est recadrée au centre, sur le lockup.
+- Si `prefers-reduced-motion` est actif, la vidéo n’est pas jouée : l’image finale (`ars-aeterna-poster.jpg`) est affichée.
+- Le wordmark du site est désormais en **Cinzel** (SIL OFL), en cohérence avec le film ; **Space Mono** reste réservé aux étiquettes, index et données.
+- Le prompt de régénération est dans [`docs/prompt-video-logo.md`](docs/prompt-video-logo.md).
 
 ## Positionnement éditorial
 
@@ -84,17 +100,20 @@ Résumé : le site reste à quatre produits. Opus Universale est un instrument s
 - Téléchargements : remplacer les `href="#"` de la section `#telechargements` par les URLs réelles et retirer `data-download-pending` pour activer les liens.
 - Mentions légales : hébergeur, immatriculation, responsable de publication.
 - Domaine et URLs canoniques / Open Graph.
-- Visuels produits : les icônes officielles sont utilisées ; les plaques éditoriales sont générées en CSS/SVG.
+- Visuels produits : les icônes officielles sont utilisées ; le film du héros est dans `assets/video/` (remplacer la vidéo et son poster si le film évolue).
 - Réseaux sociaux éventuels (aucun lien n’est présent aujourd’hui).
 
 ## Accessibilité et qualité
 
 - Structure sémantique, lien d’évitement, focus visible, navigation clavier.
 - Contrastes alignés sur la charte (texte courant sur fond sombre).
-- `prefers-reduced-motion` respecté ; révélation désactivée.
+- `prefers-reduced-motion` respecté : révélation désactivée, film remplacé par son image finale.
+- Le film automatique dispose d’un bouton pause et ne contient aucun son.
 - Aucun cookie, aucun traceur, aucune ressource tierce.
 - Le contenu reste visible sans JavaScript (les animations sont additives).
 
 ## Licence des polices
 
 `Space Mono` est distribué sous SIL Open Font License 1.1. Le texte de licence est dans `assets/fonts/OFL.txt`.
+
+`Cinzel` est également sous SIL Open Font License 1.1 ; le fichier embarqué est `assets/fonts/cinzel-400.woff2`, la licence dans `assets/fonts/OFL-cinzel.txt`.
