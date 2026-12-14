@@ -44,7 +44,7 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   ├── site.js                # navigation, révélation, contact, horloge locale
 │   ├── products/              # icônes officielles des quatre produits
 │   ├── video/
-│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 16 s, boucle
+│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 16 s
 │   │   └── ars-aeterna-poster.jpg
 │   ├── favicon.svg
 │   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
@@ -71,10 +71,11 @@ La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et le
 
 ## Le film
 
-Le héros intègre un film d’identité de 16 secondes, en boucle : `assets/video/ars-aeterna.mp4`.
+Le héros intègre un film d’identité de 16 secondes : `assets/video/ars-aeterna.mp4`.
 
 - `ARS` se forme en grains, se lisse, `AETERNA` s’allume en même temps ; la suite des quatre produits apparaît en pied.
-- Le film est muet, joué automatiquement, en boucle, avec un bouton `Pause` / `Lecture`.
+- Le film est muet, joué automatiquement une fois ; il se termine sur le lockup complet
+  (textes visibles), sans fondu au noir. Un bouton « Revenir au début » permet de le relancer.
 - Le cadre du héros est vertical (5:6) : la vidéo 16:9 est recadrée au centre, sur le lockup.
 - Si `prefers-reduced-motion` est actif, la vidéo n’est pas jouée : l’image finale (`ars-aeterna-poster.jpg`) est affichée.
 - Le wordmark du site est désormais en **Cinzel** (SIL OFL), en cohérence avec le film ; **Space Mono** reste réservé aux étiquettes, index et données.
@@ -108,7 +109,7 @@ Résumé : le site reste à quatre produits. Opus Universale est un instrument s
 - Structure sémantique, lien d’évitement, focus visible, navigation clavier.
 - Contrastes alignés sur la charte (texte courant sur fond sombre).
 - `prefers-reduced-motion` respecté : révélation désactivée, film remplacé par son image finale.
-- Le film automatique dispose d’un bouton pause et ne contient aucun son.
+- Le film est muet ; un bouton « Revenir au début » est accessible au clavier.
 - Aucun cookie, aucun traceur, aucune ressource tierce.
 - Le contenu reste visible sans JavaScript (les animations sont additives).
 

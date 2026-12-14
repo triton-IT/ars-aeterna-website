@@ -37,12 +37,12 @@ IDENTITÉ
 
 CADRE
 - ARS : Cinzel 400, 268 px, interlettrage 3,2 px, centré, ligne de base y = 400.
-- AETERNA : Cinzel 400, 70 px, interlettrage 21 px (0,30 em), centré, ligne de base y = 480.
-  Ratio ARS / AETERNA ≈ 3,8 : 1.
+- AETERNA : Cinzel 400, 80 px, interlettrage 24 px (0,30 em), centré, ligne de base y = 480.
+  Ratio ARS / AETERNA ≈ 3,35 : 1.
 - Pied produits : Space Mono 400, 15 px, interlettrage 3,3 px, centré, ligne de base y = 748.
   Texte exact : LUX OBSCURA · VOX AETHEREA · VIA INFINITA · NIX STELLATA
-- Filet du pied : 1 px, largeur 600 px, y = 700, dégradé horizontal
-  transparent → rgba(215,176,106,.42) → transparent.
+- Filet du pied : 1,5 px, largeur 600 px, y = 700, dégradé horizontal
+  transparent → rgba(245,232,189,.78) → transparent.
 - Halo chaud derrière le mot : radial (800, 380), rayon 760,
   rgba(245,232,189,.10) → rgba(215,176,106,.04) → transparent ;
   il respire lentement (± 0,010 d'alpha, période ≈ 12 s).
@@ -79,11 +79,15 @@ B. Lissage (vague de lumière, pas de balayage)
 - Une vague de lumière traverse le mot de gauche à droite entre 6,10 et 10,10 s
   (durée 4,0 s, easing cubic out d'exposant 1,4 : le front part immédiatement, puis se pose).
   Elle démarre avant que les derniers grains soient posés : le lissage et
-  l'agglutination se chevauchent, sans temps mort visible. Ce n'est pas une ligne : une respiration elliptique très douce,
-  ≈ 230 × 630 px, crème à 9,5 %, accompagne le front.
+  l'agglutination se chevauchent, sans temps mort visible.
+- Le halo n'est jamais dessiné sur le fond : il n'existe que sur le texte.
+  Sur la forme pleine, une bande crème (largeur 320 px, centrée sur le front, alpha .55)
+  est appliquée en `source-atop` : seules les lettres s'éclairent.
+  Sur les grains, une gaussienne (sigma 90 px autour du front) rapproche la couleur
+  de (255, 246, 218) et augmente l'alpha de 35 % : seuls les carrés s'allument.
 - Le masque de la forme pleine a un bord doux de 160 px (de front - 140 px à front + 20 px).
-- La forme pleine est dessinée **sous** les grains ; le halo de polissage passe **au-dessus**
-  des grains. On voit donc les grains s'éteindre dans la lumière, pas un wipe.
+- La forme pleine est dessinée **sous** les grains ; les grains s'éteignent en se réduisant,
+  pas en wipe. Aucun halo n'est visible dans les zones vides du fond.
 - Les grains ne sont pas coupés net : leur alpha suit une rampe de 240 px
   (de cible.x - 60 à cible.x + 180), leur taille diminue de 48 % et ils montent
   de 3,5 px pendant qu'ils s'éteignent.
@@ -95,14 +99,13 @@ B. Lissage (vague de lumière, pas de balayage)
 
 AETERNA — LA LUMIÈRE QUI TRACE (6,10 → ≈ 10,10 s)
 - Le mot s'allume en même temps que ARS : même départ à 6,10 s, même fin à 10,10 s.
-- Il apparaît progressivement derrière une lame de lumière verticale
-  qui balaie de gauche à droite en 4,0 s.
-- Lame : 2 px, dégradé vertical transparent → rgba(255,246,218,.42) → transparent.
-- Elle tremble à peine : translation verticale ± 1,4 px et rotation ± 0,02 rad
-  selon une sinusoïde lente ; le halo au bout respire.
-- Le masque des lettres a un bord doux de 48 px ; pas de clip dur.
-- Lettres : Cinzel 400, 70 px, or profond rgba(215,176,106,.92),
-  halo shadowBlur 8, opacité finale ≈ 0,95.
+- Il apparaît progressivement de gauche à droite en 4,0 s, derrière un front de lumière.
+- Aucune lame ni halo sur le fond : la lumière ne se voit que sur les lettres.
+  Le masque des lettres a un bord doux de 48 px ; une bande crème
+  (de front - 100 px à front + 30 px, alpha .75) est appliquée en `source-atop`
+  pour éclairer le bord d'apparition des lettres.
+- Lettres : Cinzel 400, 80 px, or clair rgba(230,202,146,.96),
+  halo shadowBlur 10, opacité finale ≈ 0,96.
 - Aucune poussière sur AETERNA.
 
 PIED PRODUITS (10,25 → 11,90 s)
@@ -111,19 +114,21 @@ PIED PRODUITS (10,25 → 11,90 s)
 - Puis la ligne des quatre produits apparaît en fondu (10,80–11,90 s),
   avec une tiny translation verticale de 5 px vers le haut.
 - Une seule ligne, pas quatre blocs : LUX OBSCURA · VOX AETHEREA · VIA INFINITA · NIX STELLATA.
-- Space Mono 15 px, interlettrage 3,3 px, rgba(170,169,164,.62).
+- Space Mono 15 px, interlettrage 3,3 px, rgba(170,169,164,.68).
 - Aucune autre ligne : pas de « société dédiée à la création ».
 
 MOUVEMENT ET VIE (sur toute la durée)
 - Lent travelling optique de 1,021 à 1,004 sur 16 s.
 - Le halo chaud respire, les poussières ambiantes dérivent lentement.
-- Un passage de lumière très doux traverse le lockup de 12,2 à 13,8 s (≈ 4,5 % d'alpha).
+- Un passage de lumière très doux traverse le lockup de 12,2 à 13,8 s, uniquement sur le texte
+  (appliqué en `source-atop` sur ARS et AETERNA) : aucun reflet sur le fond.
 - Pas de temps mort figé : même pendant les tenues, quelque chose respire.
 
 FIN (11,90 → 16 s)
 - Tenue du lockup complet (maison + pied produits).
-- Fondu d'entrée 0–1,0 s ; fondu de sortie 15,0–16,0 s vers #06070a.
-- Boucle propre : première et dernière image noires.
+- Fondu d'entrée 0–1,0 s ; pas de fondu de sortie : la dernière image est le lockup complet,
+  textes visibles.
+- Le film s'ouvre sur un noir qui s'éclaircit et se termine sur le lockup, sans fondu au noir.
 
 CRITÈRES D'ACCEPTATION
 - À 2 s : la nuée tourne et se contracte.
@@ -133,6 +138,7 @@ CRITÈRES D'ACCEPTATION
 - À 10,10 s : ARS et AETERNA se complètent ensemble ; ARS est net, sans aucun point.
 - À 11,90 s : le pied produits est en place, une seule ligne, sans autre mention.
 - À 14 s : ARS lissé + AETERNA + les quatre produits, centrés.
+- À 16 s : dernière image = lockup complet visible, aucun fondu au noir.
 - Aucun produit représenté par son icône, aucune ligne de balayage visible.
 ```
 

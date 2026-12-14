@@ -859,28 +859,53 @@ ol {
   text-transform: uppercase;
 }
 
-.film__toggle {
-  display: none;
-  padding: 2px 0;
-  border: 0;
-  border-bottom: 1px solid transparent;
-  background: none;
-  color: var(--gold-deep);
-  font: inherit;
-  letter-spacing: inherit;
-  text-transform: inherit;
+.film__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 16px;
+  background: linear-gradient(180deg, rgba(9, 11, 15, 0) 50%, rgba(9, 11, 15, 0.62) 100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease);
+}
+
+.film__frame:hover .film__overlay,
+.film__frame:has(.film__replay:focus-visible) .film__overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.film__replay {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--gold-line);
+  background: rgba(9, 11, 15, 0.82);
+  color: var(--gold);
   cursor: pointer;
-  transition: color 0.18s var(--ease), border-color 0.18s var(--ease);
+  transition:
+    background-color 0.18s var(--ease),
+    border-color 0.18s var(--ease),
+    color 0.18s var(--ease);
 }
 
-.js .film__toggle {
-  display: inline-flex;
+.film__replay svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
 }
 
-.film__toggle:hover,
-.film__toggle:focus-visible {
+.film__replay:hover,
+.film__replay:focus-visible {
+  border-color: var(--gold-active);
+  background: var(--gold-soft);
   color: var(--gold-active);
-  border-bottom-color: currentColor;
 }
 
 @media (max-width: 900px) {
@@ -900,7 +925,7 @@ ol {
     opacity: 1;
   }
 
-  .js .film__toggle {
+  .film__overlay {
     display: none;
   }
 }

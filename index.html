@@ -104,7 +104,6 @@
                 width="1280"
                 height="720"
                 muted
-                loop
                 playsinline
                 preload="metadata"
                 aria-label="Film d’identité Ars Aeterna : ARS se forme en grains puis se lisse, AETERNA s’allume, la suite des quatre produits apparaît."
@@ -115,10 +114,23 @@
                 alt=""
                 aria-hidden="true"
               >
+              <div class="film__overlay">
+                <button
+                  class="film__replay"
+                  type="button"
+                  data-film-replay
+                  aria-label="Revenir au début de la vidéo"
+                  title="Revenir au début"
+                >
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M4.5 7.5A6 6 0 1 1 4 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                    <path d="M4.5 3.5v4h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
             </div>
             <figcaption class="film__caption">
-              <span>Film d’identité — 16 s, boucle<span class="sr-only"> : ARS se forme en grains, se lisse, AETERNA s’allume, puis la suite des quatre produits apparaît.</span></span>
-              <button class="film__toggle" type="button" data-film-toggle aria-label="Mettre le film en pause">Pause</button>
+              <span>Film d’identité — 16 s<span class="sr-only"> : ARS se forme en grains, se lisse, AETERNA s’allume, puis la suite des quatre produits apparaît.</span></span>
             </figcaption>
           </figure>
         </div>

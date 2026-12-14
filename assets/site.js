@@ -122,51 +122,28 @@
 
   /* Film ---------------------------------------------------------------- */
   const film = document.querySelector("[data-film]");
-  const filmToggle = document.querySelector("[data-film-toggle]");
+  const filmReplay = document.querySelector("[data-film-replay]");
 
   if (film) {
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let userPaused = false;
-
-    const setFilmLabel = (playing) => {
-      if (!filmToggle) return;
-      filmToggle.textContent = playing ? "Pause" : "Lecture";
-      filmToggle.setAttribute(
-        "aria-label",
-        playing ? "Mettre le film en pause" : "Lire le film",
-      );
-    };
-
-    const playFilm = () => {
-      film.play().then(
-        () => {
-          userPaused = false;
-        },
-        () => {},
-      );
-    };
-
-    filmToggle?.addEventListener("click", () => {
-      if (film.paused) {
-        playFilm();
-      } else {
-        userPaused = true;
-        film.pause();
-      }
-    });
-
     const filmFigure = film.closest(".film");
 
-    film.addEventListener("play", () => setFilmLabel(true));
+    const playFilm = () => {
+      if (film.ended || reducedMotion.matches) return;
+      film.play().catch(() => {});
+    };
+
     film.addEventListener("timeupdate", () => {
       if (film.currentTime > 0.55) filmFigure?.classList.add("is-started");
     });
-    film.addEventListener("pause", () => setFilmLabel(false));
-    setFilmLabel(!film.paused);
+
+    filmReplay?.addEventListener("click", () => {
+      film.currentTime = 0;
+      film.play().catch(() => {});
+    });
 
     if (reducedMotion.matches) {
       film.pause();
-      setFilmLabel(false);
     } else {
       playFilm();
     }
@@ -177,7 +154,7 @@
           entries.forEach((entry) => {
             if (!entry.isIntersecting) {
               film.pause();
-            } else if (!userPaused && !reducedMotion.matches) {
+            } else {
               playFilm();
             }
           });
@@ -188,11 +165,7 @@
     }
 
     reducedMotion.addEventListener?.("change", (event) => {
-      if (event.matches) {
-        userPaused = true;
-        film.pause();
-        setFilmLabel(false);
-      }
+      if (event.matches) film.pause();
     });
   }
 
