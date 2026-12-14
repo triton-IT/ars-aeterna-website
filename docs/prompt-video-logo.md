@@ -76,22 +76,27 @@ A. Agglutination
 - Seeds : 0x3B1F pour les grains, 0xA55E7 pour le décor.
 
 B. Lissage (vague de lumière, pas de balayage)
-- Une vague de lumière traverse le mot de gauche à droite entre 3,80 et 5,60 s
-  (easing cubic out : le front part immédiatement, puis se pose).
+- Une vague de lumière traverse le mot de gauche à droite entre 3,80 et 5,80 s
+  (durée 2,0 s, easing cubic out d'exposant 1,4 : le front part immédiatement, puis se pose).
   Elle démarre avant que les derniers grains soient posés : le lissage et
   l'agglutination se chevauchent, sans temps mort visible. Ce n'est pas une ligne : une respiration elliptique très douce,
   ≈ 187 × 510 px, crème à 8,5 %, accompagne le front.
-- Le masque de la forme pleine a un bord doux de 100 px ; il suit le front.
+- Le masque de la forme pleine a un bord doux de 160 px (de front - 140 px à front + 20 px).
+- La forme pleine est dessinée **sous** les grains ; le halo de polissage passe **au-dessus**
+  des grains. On voit donc les grains s'éteindre dans la lumière, pas un wipe.
+- Les grains ne sont pas coupés net : leur alpha suit une rampe de 240 px
+  (de cible.x - 60 à cible.x + 180), leur taille diminue de 48 % et ils montent
+  de 3,5 px pendant qu'ils s'éteignent.
 - Les grains s'éteignent quand le front les dépasse :
-  alpha du grain = 1 - smoothstep(cible.x - 60 ; cible.x + 16 ; front).
+  alpha du grain = 1 - smoothstep(cible.x - 60 ; cible.x + 180 ; front).
 - Remplissage : Cinzel 400, 268 px, dégradé horizontal #fff6da → #f5e8bd → #d7b06a ;
   halo : shadowColor rgba(245,232,189,.20), blur 18 px.
-- À 5,60 s, ARS est parfaitement net, sans aucun point, aussi propre que AETERNA.
+- À 5,80 s, ARS est parfaitement net, sans aucun point, aussi propre que AETERNA.
 
-AETERNA — LA LUMIÈRE QUI TRACE (3,80 → ≈ 5,60 s)
-- Le mot s'allume en même temps que ARS : même départ à 3,80 s, même fin à 5,60 s.
+AETERNA — LA LUMIÈRE QUI TRACE (3,80 → ≈ 5,80 s)
+- Le mot s'allume en même temps que ARS : même départ à 3,80 s, même fin à 5,80 s.
 - Il apparaît progressivement derrière une lame de lumière verticale
-  qui balaie de gauche à droite en 1,80 s.
+  qui balaie de gauche à droite en 2,0 s.
 - Lame : 2 px, dégradé vertical transparent → rgba(255,246,218,.42) → transparent.
 - Elle tremble à peine : translation verticale ± 1,4 px et rotation ± 0,02 rad
   selon une sinusoïde lente ; le halo au bout respire.
@@ -100,10 +105,10 @@ AETERNA — LA LUMIÈRE QUI TRACE (3,80 → ≈ 5,60 s)
   halo shadowBlur 8, opacité finale ≈ 0,95.
 - Aucune poussière sur AETERNA.
 
-PIED PRODUITS (5,70 → 6,85 s)
+PIED PRODUITS (5,90 → 7,05 s)
 - Après que les deux mots sont allumés, le filet se déploie du centre vers les bords
-  (largeur 0 → 600 px, 5,70–6,25 s).
-- Puis la ligne des quatre produits apparaît en fondu (6,10–6,85 s),
+  (largeur 0 → 600 px, 5,90–6,45 s).
+- Puis la ligne des quatre produits apparaît en fondu (6,30–7,05 s),
   avec une tiny translation verticale de 5 px vers le haut.
 - Une seule ligne, pas quatre blocs : LUX OBSCURA · VOX AETHEREA · VIA INFINITA · NIX STELLATA.
 - Space Mono 15 px, interlettrage 3,3 px, rgba(170,169,164,.62).
@@ -112,10 +117,10 @@ PIED PRODUITS (5,70 → 6,85 s)
 MOUVEMENT ET VIE (sur toute la durée)
 - Lent travelling optique de 1,021 à 1,004 sur 10 s.
 - Le halo chaud respire, les poussières ambiantes dérivent lentement.
-- Un passage de lumière très doux traverse le lockup de 7,0 à 8,3 s (≈ 4,5 % d'alpha).
+- Un passage de lumière très doux traverse le lockup de 7,2 à 8,5 s (≈ 4,5 % d'alpha).
 - Pas de temps mort figé : même pendant les tenues, quelque chose respire.
 
-FIN (6,85 → 10 s)
+FIN (7,05 → 10 s)
 - Tenue du lockup complet (maison + pied produits).
 - Fondu d'entrée 0–0,55 s ; fondu de sortie 9,55–10 s vers #06070a.
 - Boucle propre : première et dernière image noires.
@@ -125,8 +130,8 @@ CRITÈRES D'ACCEPTATION
 - À 3,6 s : ARS se lit en grain, en écriture serif, par paquets irréguliers.
 - À 4,0 s : le lissage a déjà commencé alors que les derniers grains se posent ;
   AETERNA s'allume en dessous — le grain et le mot propre se chevauchent.
-- À 5,60 s : ARS et AETERNA se complètent ensemble ; ARS est net, sans aucun point.
-- À 6,85 s : le pied produits est en place, une seule ligne, sans autre mention.
+- À 5,80 s : ARS et AETERNA se complètent ensemble ; ARS est net, sans aucun point.
+- À 7,05 s : le pied produits est en place, une seule ligne, sans autre mention.
 - À 9 s : ARS lissé + AETERNA + les quatre produits, centrés.
 - Aucun produit représenté par son icône, aucune ligne de balayage visible.
 ```
