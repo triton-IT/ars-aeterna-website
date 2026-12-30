@@ -43,14 +43,14 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   ├── site.css               # tokens + mise en page
 │   ├── site.js                # navigation, révélation, contact, horloge locale
 │   ├── products/              # icônes officielles des quatre produits
-│   ├── video/
-│   │   ├── ars-aeterna.mp4    # film d’identité, 1280 × 720, 16 s
-│   │   └── ars-aeterna-poster.jpg
-│   ├── favicon.svg
+│   ├── logo/
+│   │   ├── ars-aeterna-emblem.svg  # cadre de Vitruve sans la figure
+│   │   └── ars-aeterna-mark.svg    # marque simplifiée (en-tête, pied de page)
+│   ├── favicon.svg            # favicon dérivé de la marque
 │   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
 └── docs/
     ├── opus-positionnement.md # proposition Opus
-    └── prompt-video-logo.md   # prompt de régénération du film
+    └── propositions/          # proposition graphique du logo
 ```
 
 ## Identité
@@ -61,25 +61,24 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - or champagne `#f5e8bd`, or profond `#d7b06a` ;
 - gris chauds pour le texte secondaire ;
 - angles nets, filets fins, ombres sobres ;
-- `Cinzel` pour le wordmark, en cohérence avec le film ;
+- `Cinzel` pour le wordmark ;
 - `Space Mono` pour les étiquettes, index et données ;
 - grandes compositions typographiques, or réservé aux accents et aux états.
 
-Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL), la même police que le film. Il s’écarte volontairement du wordmark mono du splash du design system pour aligner le site sur le film ; Space Mono reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de marque n’a été redessiné. Le favicon reste typographique (`ARS`, en mono) en attendant un éventuel favicon officiel.
+Le logo reprend le cadre de l’Homme de Vitruve sans la figure : un carré et un cercle d’or fins, décalés comme dans le dessin de Léonard, avec leurs repères de construction. Le centre reste vide. Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL) ; **Space Mono** reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de marque n’a été redessiné. Le favicon est dérivé de l’emblème.
 
 La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et les tokens dans `ars-aeterna-design-system/packages/design-system/src/tokens/tokens.css`.
 
-## Le film
+## Le logo
 
-Le héros intègre un film d’identité de 16 secondes : `assets/video/ars-aeterna.mp4`.
+Le logo d’Ars Aeterna est le **cadre de Vitruve sans la figure** : un carré et un cercle d’or fins, décalés comme dans le dessin de Léonard, avec leurs repères de construction. Le centre reste vide.
 
-- `ARS` se forme en grains, se lisse, `AETERNA` s’allume en même temps ; la suite des quatre produits apparaît en pied.
-- Le film est muet, joué automatiquement une fois ; il se termine sur le lockup complet
-  (textes visibles), sans fondu au noir. Un bouton « Revenir au début » permet de le relancer.
-- Le cadre du héros est vertical (5:6) : la vidéo 16:9 est recadrée au centre, sur le lockup.
-- Si `prefers-reduced-motion` est actif, la vidéo n’est pas jouée : l’image finale (`ars-aeterna-poster.jpg`) est affichée.
-- Le wordmark du site est désormais en **Cinzel** (SIL OFL), en cohérence avec le film ; **Space Mono** reste réservé aux étiquettes, index et données.
-- Le prompt de régénération est dans [`docs/prompt-video-logo.md`](docs/prompt-video-logo.md).
+- Emblème vectoriel : `assets/logo/ars-aeterna-emblem.svg` (panneau du héros).
+- Marque simplifiée : `assets/logo/ars-aeterna-mark.svg` (en-tête et pied de page).
+- Favicon : `assets/favicon.svg`.
+- Wordmark : `ARS·AETERNA` en Cinzel, accompagné du descripteur en Space Mono.
+- Punchline : « Un cadre, pas une limite. »
+- La proposition graphique complète est dans `docs/propositions/`.
 
 ## Positionnement éditorial
 
@@ -101,15 +100,15 @@ Résumé : le site reste à quatre produits. Opus Universale est un instrument s
 - Téléchargements : remplacer les `href="#"` de la section `#telechargements` par les URLs réelles et retirer `data-download-pending` pour activer les liens.
 - Mentions légales : hébergeur, immatriculation, responsable de publication.
 - Domaine et URLs canoniques / Open Graph.
-- Visuels produits : les icônes officielles sont utilisées ; le film du héros est dans `assets/video/` (remplacer la vidéo et son poster si le film évolue).
+- Visuels produits : les icônes officielles sont utilisées ; le logo est dans `assets/logo/` et le favicon dans `assets/favicon.svg`.
 - Réseaux sociaux éventuels (aucun lien n’est présent aujourd’hui).
 
 ## Accessibilité et qualité
 
 - Structure sémantique, lien d’évitement, focus visible, navigation clavier.
 - Contrastes alignés sur la charte (texte courant sur fond sombre).
-- `prefers-reduced-motion` respecté : révélation désactivée, film remplacé par son image finale.
-- Le film est muet ; un bouton « Revenir au début » est accessible au clavier.
+- `prefers-reduced-motion` respecté : révélation désactivée.
+- Le logo est fourni en SVG avec un texte alternatif sur le panneau du héros.
 - Aucun cookie, aucun traceur, aucune ressource tierce.
 - Le contenu reste visible sans JavaScript (les animations sont additives).
 

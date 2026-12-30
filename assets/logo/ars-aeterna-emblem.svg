@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-labelledby="t d">
+  <title id="t">Emblème Ars Aeterna</title>
+  <desc id="d">Le cadre de Vitruve sans la figure : un carré et un cercle d’or décalés, avec leurs repères de construction. Le centre est vide.</desc>
+  <defs>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6da"/>
+      <stop offset="55%" stop-color="#f5e8bd"/>
+      <stop offset="100%" stop-color="#d7b06a"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5e8bd"/>
+      <stop offset="48%" stop-color="#fff6da"/>
+      <stop offset="100%" stop-color="#d7b06a"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#f5e8bd" stroke-width="1" opacity="0.14">
+      <line x1="240" y1="34" x2="240" y2="454"/>
+      <line x1="40" y1="245" x2="440" y2="245"/>
+    </g>
+    <rect x="70" y="90" width="340" height="340" stroke="url(#goldV)" stroke-width="2.6"/>
+    <circle cx="240" cy="245" r="170" stroke="url(#goldH)" stroke-width="2.6"/>
+    <g stroke="#f5e8bd" stroke-width="1.8" opacity="0.62">
+      <line x1="240" y1="63" x2="240" y2="75"/>
+      <line x1="240" y1="415" x2="240" y2="427"/>
+      <line x1="58" y1="245" x2="70" y2="245"/>
+      <line x1="410" y1="245" x2="422" y2="245"/>
+      <path d="M58 90 H70 M70 78 V90"/>
+      <path d="M410 90 H422 M410 78 V90"/>
+      <path d="M58 430 H70 M70 430 V442"/>
+      <path d="M410 430 H422 M410 430 V442"/>
+    </g>
+    <g fill="#f5e8bd" opacity="0.52">
+      <circle cx="170.18" cy="90" r="2.2"/>
+      <circle cx="309.82" cy="90" r="2.2"/>
+    </g>
+  </g>
+</svg>

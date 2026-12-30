@@ -120,55 +120,6 @@
     });
   }
 
-  /* Film ---------------------------------------------------------------- */
-  const film = document.querySelector("[data-film]");
-  const filmReplay = document.querySelector("[data-film-replay]");
-
-  if (film) {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const filmFigure = film.closest(".film");
-
-    const playFilm = () => {
-      if (film.ended || reducedMotion.matches) return;
-      film.play().catch(() => {});
-    };
-
-    film.addEventListener("timeupdate", () => {
-      if (film.currentTime > 0.55) filmFigure?.classList.add("is-started");
-    });
-
-    filmReplay?.addEventListener("click", () => {
-      film.currentTime = 0;
-      film.play().catch(() => {});
-    });
-
-    if (reducedMotion.matches) {
-      film.pause();
-    } else {
-      playFilm();
-    }
-
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (!entry.isIntersecting) {
-              film.pause();
-            } else {
-              playFilm();
-            }
-          });
-        },
-        { threshold: 0.15 },
-      );
-      observer.observe(film);
-    }
-
-    reducedMotion.addEventListener?.("change", (event) => {
-      if (event.matches) film.pause();
-    });
-  }
-
   /* Reveal ---------------------------------------------------------------- */
   const targets = [...document.querySelectorAll("[data-reveal]")];
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

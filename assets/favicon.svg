@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title>Ars Aeterna</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <rect width="64" height="64" fill="#090b0f"/>
-  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#d7b06a" stroke-width="1.25"/>
-  <text x="32" y="41" text-anchor="middle" font-family="'Space Mono', monospace" font-size="22" font-weight="700" letter-spacing="0" fill="#d7b06a">ARS</text>
+  <g fill="none">
+    <rect x="9" y="11" width="46" height="46" stroke="#d7b06a" stroke-width="3.4"/>
+    <circle cx="32" cy="29.2" r="20.5" stroke="#f5e8bd" stroke-width="3.4"/>
+  </g>
 </svg>
