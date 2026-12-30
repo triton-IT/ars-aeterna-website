@@ -98,7 +98,7 @@
 
       if (status) {
         status.textContent =
-          "Votre logiciel de messagerie va s’ouvrir pour confirmer l’envoi. Sinon, écrivez à bonjour@ars-aeterna.studio.";
+          "Votre messagerie va s’ouvrir : relisez et envoyez. Sinon, écrivez à bonjour@ars-aeterna.studio.";
       }
 
       window.location.assign(mailto);
@@ -114,7 +114,7 @@
         event.preventDefault();
         const status = document.querySelector("[data-download-status]");
         if (status) {
-          status.textContent = `Le téléchargement de ${link.dataset.downloadPending} sera publié prochainement. Écrivez-nous à bonjour@ars-aeterna.studio pour recevoir le lien.`;
+          status.textContent = `Le téléchargement de ${link.dataset.downloadPending} arrive bientôt. Écrivez-nous à bonjour@ars-aeterna.studio et on vous envoie le lien.`;
         }
       });
     });
