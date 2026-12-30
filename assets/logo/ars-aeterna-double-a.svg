@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-labelledby="t d">
+  <title id="t">Ars Aeterna — Double A dans le cadre de Vitruve</title>
+  <desc id="d">Le cadre de Vitruve décalé — carré et cercle d’or — renferme deux A en miroir vertical inscrits dans le cercle : le A renversé en haut évoque des bras levés, le A du bas des jambes. AA pour Ars Aeterna.</desc>
+  <defs>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6da"/>
+      <stop offset="55%" stop-color="#f5e8bd"/>
+      <stop offset="100%" stop-color="#d7b06a"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5e8bd"/>
+      <stop offset="48%" stop-color="#fff6da"/>
+      <stop offset="100%" stop-color="#d7b06a"/>
+    </linearGradient>
+    <path id="a" d="M359 714 655 6H570L339 619ZM144 73Q137 53 142.0 39.0Q147 25 158.5 17.5Q170 10 182 10H191V0H-10V10Q-10 10 -5.5 10.0Q-1 10 -1 10Q22 10 46.5 24.5Q71 39 87 73ZM359 714 368 644 117 3H57L313 611Q313 611 318.5 623.5Q324 636 331.5 654.0Q339 672 344.5 689.0Q350 706 350 714ZM500 273V243H187V273ZM545 73H627Q642 39 667.0 24.5Q692 10 715 10Q715 10 719.0 10.0Q723 10 723 10V0H498V10H507Q526 10 541.0 26.5Q556 43 545 73Z"/>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#f5e8bd" stroke-width="1" opacity="0.14">
+      <line x1="240" y1="34" x2="240" y2="454"/>
+      <line x1="40" y1="245" x2="440" y2="245"/>
+    </g>
+    <rect x="70" y="90" width="340" height="340" stroke="url(#goldV)" stroke-width="2.6"/>
+    <circle cx="240" cy="245" r="170" stroke="url(#goldH)" stroke-width="2.6"/>
+    <g stroke="#f5e8bd" stroke-width="1.8" opacity="0.62">
+      <line x1="240" y1="63" x2="240" y2="75"/>
+      <line x1="240" y1="415" x2="240" y2="427"/>
+      <line x1="58" y1="245" x2="70" y2="245"/>
+      <line x1="410" y1="245" x2="422" y2="245"/>
+      <path d="M58 90 H70 M70 78 V90"/>
+      <path d="M410 90 H422 M410 78 V90"/>
+      <path d="M58 430 H70 M70 430 V442"/>
+      <path d="M410 430 H422 M410 430 V442"/>
+    </g>
+    <g fill="#f5e8bd" opacity="0.52">
+      <circle cx="170.18" cy="90" r="2.2"/>
+      <circle cx="309.82" cy="90" r="2.2"/>
+    </g>
+  </g>
+  <g fill="url(#goldV)">
+    <use href="#a" transform="translate(165.819 393.570) scale(0.20808 -0.20808)"/>
+    <g transform="translate(0 490) scale(1 -1)">
+      <use href="#a" transform="translate(165.819 393.570) scale(0.20808 -0.20808)"/>
+    </g>
+  </g>
+</svg>

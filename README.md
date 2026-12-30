@@ -44,9 +44,10 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   ├── site.js                # navigation, révélation, contact, horloge locale
 │   ├── products/              # icônes officielles des quatre produits
 │   ├── logo/
-│   │   ├── ars-aeterna-emblem.svg  # cadre de Vitruve sans la figure
-│   │   └── ars-aeterna-mark.svg    # marque simplifiée (en-tête, pied de page)
-│   ├── favicon.svg            # favicon dérivé de la marque
+│   │   ├── ars-aeterna-double-a.svg  # logo officiel : double A dans le cadre décalé
+│   │   ├── ars-aeterna-matrix.svg    # matrice : cadre vide (carré + cercle décalés)
+│   │   └── ars-aeterna-mark.svg      # marque simplifiée (en-tête, pied de page)
+│   ├── favicon.svg            # favicon dérivé du double A simplifié
 │   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
 └── docs/
     ├── opus-positionnement.md # proposition Opus
@@ -65,15 +66,16 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - `Space Mono` pour les étiquettes, index et données ;
 - grandes compositions typographiques, or réservé aux accents et aux états.
 
-Le logo reprend le cadre de l’Homme de Vitruve sans la figure : un carré et un cercle d’or fins, décalés comme dans le dessin de Léonard, avec leurs repères de construction. Le centre reste vide. Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL) ; **Space Mono** reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de marque n’a été redessiné. Le favicon est dérivé de l’emblème.
+Le logo officiel reprend le cadre de l’Homme de Vitruve — un carré et un cercle d’or légèrement décalés, avec leurs repères de construction — et renferme un **double A** en miroir vertical inscrit dans le cercle : le A renversé en haut évoque des bras levés, le A du bas des jambes, et les deux initiales disent *Ars Aeterna*. Le cadre vide est conservé comme **matrice de marque** pour les contenus et déclinaisons. Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL) ; **Space Mono** reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de produit n’a été redessiné. Le favicon est dérivé du double A simplifié.
 
 La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et les tokens dans `ars-aeterna-design-system/packages/design-system/src/tokens/tokens.css`.
 
 ## Le logo
 
-Le logo d’Ars Aeterna est le **cadre de Vitruve sans la figure** : un carré et un cercle d’or fins, décalés comme dans le dessin de Léonard, avec leurs repères de construction. Le centre reste vide.
+Le logo d’Ars Aeterna est le **double A dans le cadre de Vitruve décalé**, inscrit dans le cercle.
 
-- Emblème vectoriel : `assets/logo/ars-aeterna-emblem.svg` (panneau du héros).
+- Logo officiel (emblème complet) : `assets/logo/ars-aeterna-double-a.svg` (panneau du héros).
+- Matrice de marque (cadre vide) : `assets/logo/ars-aeterna-matrix.svg`.
 - Marque simplifiée : `assets/logo/ars-aeterna-mark.svg` (en-tête et pied de page).
 - Favicon : `assets/favicon.svg`.
 - Wordmark : `ARS·AETERNA` en Cinzel, accompagné du descripteur en Space Mono.
