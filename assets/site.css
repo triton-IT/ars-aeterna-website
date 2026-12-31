@@ -1858,25 +1858,16 @@ section[id],
     linear-gradient(160deg, rgba(26, 29, 35, 0.72), rgba(9, 11, 15, 0.5));
 }
 
-.sigil::before,
-.sigil::after {
-  content: "";
+.sigil__matrix {
   position: absolute;
-  background: var(--line);
-}
-
-.sigil::before {
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 1px;
-}
-
-.sigil::after {
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 1px;
+  inset: 4%;
+  z-index: 0;
+  width: 92%;
+  height: 92%;
+  opacity: 0.26;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
 }
 
 .sigil__mark {
