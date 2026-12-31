@@ -48,7 +48,8 @@ La page unique regroupe les sections `#suite`, `#telechargements`, `#societe`, `
 │   │   ├── ars-aeterna-matrix.svg    # matrice : cadre vide (carré + cercle décalés)
 │   │   └── ars-aeterna-mark.svg      # marque simplifiée (en-tête, pied de page)
 │   ├── favicon.svg            # favicon dérivé du double A simplifié
-│   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
+│   ├── fonts/                 # Ars Aeterna (SIL OFL) + licence
+│   └── lettrines/             # lettrines A–Z (SVG enluminé + sobre), CSS et démo
 └── docs/
     ├── opus-positionnement.md # proposition Opus
     └── propositions/          # proposition graphique du logo
@@ -62,11 +63,11 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - or champagne `#f5e8bd`, or profond `#d7b06a` ;
 - gris chauds pour le texte secondaire ;
 - angles nets, filets fins, ombres sobres ;
-- `Cinzel` pour le wordmark ;
-- `Space Mono` pour les étiquettes, index et données ;
-- grandes compositions typographiques, or réservé aux accents et aux états.
+- `Ars Aeterna` (Capitalis 0.5) pour tous les textes, titres, étiquettes et données ;
+- grandes compositions typographiques, or réservé aux accents et aux états ;
+- lettrines enluminées / sobres pour les ouvertures de texte (accueil et fiches produits).
 
-Le logo officiel reprend le cadre de l’Homme de Vitruve — un carré et un cercle d’or légèrement décalés, avec leurs repères de construction — et renferme un **double A** en miroir vertical inscrit dans le cercle : le A renversé en haut évoque des bras levés, le A du bas des jambes, et les deux initiales disent *Ars Aeterna*. Le cadre vide est conservé comme **matrice de marque** pour les contenus et déclinaisons. Le wordmark `ARS·AETERNA` est composé en **Cinzel** (SIL OFL) ; **Space Mono** reste la police des étiquettes, index et données. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de produit n’a été redessiné. Le favicon est dérivé du double A simplifié.
+Le logo officiel reprend le cadre de l’Homme de Vitruve — un carré et un cercle d’or légèrement décalés, avec leurs repères de construction — et renferme un **double A** en miroir vertical inscrit dans le cercle : le A renversé en haut évoque des bras levés, le A du bas des jambes, et les deux initiales disent *Ars Aeterna*. Le cadre vide est conservé comme **matrice de marque** pour les contenus et déclinaisons. Le wordmark `ARS·AETERNA` et toute la typographie du site sont composés en **Ars Aeterna** (SIL OFL), la police de marque. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de produit n’a été redessiné. Le favicon est dérivé du double A simplifié.
 
 La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et les tokens dans `ars-aeterna-design-system/packages/design-system/src/tokens/tokens.css`.
 
@@ -78,7 +79,7 @@ Le logo d’Ars Aeterna est le **double A dans le cadre de Vitruve décalé**, i
 - Matrice de marque (cadre vide) : `assets/logo/ars-aeterna-matrix.svg`.
 - Marque simplifiée : `assets/logo/ars-aeterna-mark.svg` (en-tête et pied de page).
 - Favicon : `assets/favicon.svg`.
-- Wordmark : `ARS·AETERNA` en Cinzel, accompagné du descripteur en Space Mono.
+- Wordmark : `ARS·AETERNA` en Ars Aeterna, accompagné du descripteur en Ars Aeterna.
 - Punchline : « Un cadre, pas une limite. »
 - La proposition graphique complète est dans `docs/propositions/`.
 
@@ -116,6 +117,6 @@ Résumé : le site reste à quatre produits. Opus Universale est un instrument s
 
 ## Licence des polices
 
-`Space Mono` est distribué sous SIL Open Font License 1.1. Le texte de licence est dans `assets/fonts/OFL.txt`.
+La police du site est **Ars Aeterna** (Capitalis 0.5), distribuée sous SIL Open Font License 1.1. Le fichier embarqué est `assets/fonts/ars-aeterna-regular.woff2`, la licence dans `assets/fonts/OFL.txt`.
 
-`Cinzel` est également sous SIL Open Font License 1.1 ; le fichier embarqué est `assets/fonts/cinzel-400.woff2`, la licence dans `assets/fonts/OFL-cinzel.txt`.
+Les lettrines sont des SVG originaux dérivés des capitales Capitalis ; la feuille de style `assets/lettrines/lettrines.css` fournit les classes `.lettrine`, `.lettrine--a` … `--z` et la variante `.lettrine--sobre`.

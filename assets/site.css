@@ -1,3 +1,5 @@
+@import url("lettrines/lettrines.css");
+
 /* ==========================================================================
    ARS AETERNA — site identity
    Source: ars-aeterna-design-system/tokens/tokens.css + docs/charte-ui.md
@@ -5,25 +7,9 @@
    ========================================================================== */
 
 @font-face {
-  font-family: "Space Mono";
-  src: url("fonts/space-mono-400.woff2") format("woff2");
+  font-family: "Ars Aeterna";
+  src: url("fonts/ars-aeterna-regular.woff2") format("woff2");
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cinzel";
-  src: url("fonts/cinzel-400.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Space Mono";
-  src: url("fonts/space-mono-700.woff2") format("woff2");
-  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -55,8 +41,8 @@
   --copper: #cda776;
   --danger: #f87171;
 
-  --font-display: "Segoe UI", "Helvetica Neue", "Arial Nova", Arial, sans-serif;
-  --font-mono: "Space Mono", "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+  --font-display: "Ars Aeterna", Georgia, "Times New Roman", serif;
+  --font-mono: "Ars Aeterna", Georgia, "Times New Roman", serif;
 
   --header-h: 72px;
   --wrap: 1360px;
@@ -341,7 +327,7 @@ ol {
 
 .brand__wordmark {
   color: var(--gold-deep);
-  font-family: "Cinzel", var(--font-mono);
+  font-family: var(--font-display);
   font-size: 13px;
   font-weight: 400;
   letter-spacing: 0.22em;
