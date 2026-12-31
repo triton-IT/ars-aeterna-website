@@ -10,7 +10,7 @@
     />
     <meta name="theme-color" content="#090b0f" />
     <link rel="icon" href="../assets/favicon.svg?v=3" type="image/svg+xml" />
-    <link rel="stylesheet" href="../assets/site.css?v=4" />
+    <link rel="stylesheet" href="../assets/site.css?v=5" />
     <script src="../assets/site.js" defer></script>
   </head>
   <body id="haut">
@@ -29,10 +29,11 @@
           <a class="nav__link" href="../index.html#societe"><span>03</span>L’équipe</a>
           <a class="nav__link" href="../index.html#convictions"><span>04</span>Nos principes</a>
           <a class="nav__link" href="../index.html#contact"><span>05</span>Contact</a>
+          <a class="nav__link nav__link--external" href="https://triton-it.github.io/lux-obscura-website/" target="_blank" rel="noopener" aria-label="Site de Lux Obscura (nouvel onglet)"><span aria-hidden="true">↗</span>Site dédié</a>
         </nav>
 
         <div class="header__actions">
-          <a class="button header__contact" href="../index.html#contact">Écrivez-nous <span class="button__arrow">→</span></a>
+          <a class="button header__site" href="https://triton-it.github.io/lux-obscura-website/" target="_blank" rel="noopener" aria-label="Site de Lux Obscura (nouvel onglet)">Site dédié <span class="button__arrow" aria-hidden="true">↗</span></a>
           <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span></span></button>
         </div>
       </div>
@@ -168,118 +169,30 @@
         </div>
       </section>
 
-      <section class="product-section">
-        <div class="wrap">
-          <div class="product-section__head" data-reveal>
-            <div class="section-head__aside">
-              <span class="section-head__index">CAPACITÉS</span>
-            </div>
-            <h2 class="product-section__title">Ce que Lux Obscura sait faire.</h2>
-          </div>
-
-          <div class="cap-grid" data-reveal>
-            <article class="cap">
-              <span class="cap__index">01</span>
-              <div>
-                <h3 class="cap__title">Monter</h3>
-                <p class="cap__body">
-                  Des coupes nettes, des ajustements fluides, des pistes liées, et un retour en
-                  arrière toujours possible. Vous ne perdez rien en route.
-                </p>
-                <div class="cap__tags"><span class="tag">Précision</span><span class="tag">Multicam</span><span class="tag">Retour</span></div>
-              </div>
-            </article>
-
-            <article class="cap">
-              <span class="cap__index">02</span>
-              <div>
-                <h3 class="cap__title">Monter par le texte</h3>
-                <p class="cap__body">
-                  Transcription en français et en anglais, montage qui se fait depuis le texte,
-                  coupes proposées sur les silences et les hésitations. Rien ne s’applique sans
-                  votre accord.
-                </p>
-                <div class="cap__tags"><span class="tag">Transcription</span><span class="tag">Coupes proposées</span></div>
-              </div>
-            </article>
-
-            <article class="cap">
-              <span class="cap__index">03</span>
-              <div>
-                <h3 class="cap__title">Multicam</h3>
-                <p class="cap__body">
-                  On synchronise les caméras et le son, on change d’angle en cours de lecture, on
-                  retouche les coupes sans casser le montage. Vos choix restent en place, même
-                  quand le projet bouge.
-                </p>
-                <div class="cap__tags"><span class="tag">Angles</span><span class="tag">Sync</span><span class="tag">Réédition</span></div>
-              </div>
-            </article>
-
-            <article class="cap">
-              <span class="cap__index">04</span>
-              <div>
-                <h3 class="cap__title">Color</h3>
-                <p class="cap__body">
-                  Corriger les couleurs de base, suivre un sujet, comparer l’original et le
-                  résultat, vérifier les zones sûres. Pour les finitions très poussées — HDR,
-                  étalonnage secondaire — il existe d’autres logiciels.
-                </p>
-                <div class="cap__tags"><span class="tag">Couleur</span><span class="tag">Sujet</span><span class="tag">Regard</span></div>
-              </div>
-            </article>
-
-            <article class="cap">
-              <span class="cap__index">05</span>
-              <div>
-                <h3 class="cap__title">Audio &amp; livraison</h3>
-                <p class="cap__body">
-                  Un montage audio simple, des pistes séparées, le niveau et les crêtes sous
-                  contrôle. À la sortie : fichiers pour le web ou master, sous-titres, échange de
-                  montage et rapport de vérification.
-                </p>
-                <div class="cap__tags"><span class="tag">Niveau</span><span class="tag">Master</span><span class="tag">Échange</span></div>
-              </div>
-            </article>
-
-            <article class="cap">
-              <span class="cap__index">06</span>
-              <div>
-                <h3 class="cap__title">Continuité</h3>
-                <p class="cap__body">
-                  Un projet clair, des versions nommées, une récupération prévue. Vos fichiers et
-                  vos choix restent à vous, du début à la fin.
-                </p>
-                <div class="cap__tags"><span class="tag">Projet</span><span class="tag">Versions</span><span class="tag">Mémoire</span></div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="product-section">
-        <div class="wrap">
-          <div class="product-section__head" data-reveal>
-            <div class="section-head__aside">
-              <span class="section-head__index">PÉRIMÈTRE</span>
-            </div>
-            <h2 class="product-section__title">Ce que Lux ne fait pas.</h2>
-          </div>
-
-          <div class="limits" data-reveal>
-            <p class="limit">La fiction, le broadcast, le cinéma et les VFX : ce n’est pas son métier.</p>
-            <p class="limit">Les finitions avancées : HDR, étalonnage secondaire, monitoring externe.</p>
-            <p class="limit">Les timecodes spécialisés et les échanges avancés.</p>
-            <p class="limit">Les sous-titres embarqués et les packages réglementés.</p>
-            <p class="limit">Le travail à plusieurs en temps réel et l’audit d’entreprise.</p>
-            <p class="limit">Le pilotage matériel, le stylet, le tactile et le monitoring externe.</p>
-            <p class="limit">Les séquences d’images et les masters spécialisés.</p>
-            <p class="limit">La traduction, la recherche par le sens et la génération de vidéos depuis un script.</p>
-          </div>
-        </div>
-      </section>
-
       
+
+      <section class="product-section">
+        <div class="wrap">
+          <div class="product-section__head" data-reveal>
+            <div class="section-head__aside">
+              <span class="section-head__index">SITE DÉDIÉ</span>
+            </div>
+            <h2 class="product-section__title">Le détail est sur le site de Lux Obscura.</h2>
+          </div>
+
+          <div class="product-section__body" data-reveal>
+            <p>
+              Capacités complètes, périmètre, assistance et version de test : le site du logiciel
+              entre dans le détail.
+            </p>
+            <div class="product-section__action">
+              <a class="button button--gold" href="https://triton-it.github.io/lux-obscura-website/" target="_blank" rel="noopener" aria-label="Ouvrir le site de Lux Obscura (nouvel onglet)">
+                Ouvrir le site de Lux Obscura <span class="button__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section class="product-section">
         <div class="wrap">

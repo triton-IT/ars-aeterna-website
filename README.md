@@ -89,6 +89,7 @@ Le logo d’Ars Aeterna est le **double A dans le cadre de Vitruve décalé**, i
 - Quatre **produits**, quatre **territoires**. Le mot « atelier » n’est pas utilisé pour les produits : dans les applications, un atelier est un espace de travail interne.
 - Un ton direct, actif, orienté esprit et conception. Pas de discours technique, réseau ou local ; pas d’abonnement, pas de comparaison concurrentielle, pas de promesse de date.
 - La liberté, la clarté, l’exigence et l’élan sont exprimés de façon positive.
+- Les fiches produits d’Ars Aeterna sont des synthèses éditeur : intention, territoire et aperçu visuel. Le détail des capacités, du périmètre et de l’essai se trouve sur les sites dédiés, accessibles depuis le menu et un appel à l’action.
 - Les pages produits décrivent le périmètre réel et les limites publiées, sans transformer le site en audit technique.
 - Les fiches produits restent centrées sur les usages, pas sur les spécifications.
 
