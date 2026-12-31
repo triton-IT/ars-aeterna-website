@@ -1022,6 +1022,11 @@ ol {
   border-top: 0;
 }
 
+.section--flush:has(.closing),
+.section--closing {
+  padding-block: 0;
+}
+
 .subsection {
   margin-top: clamp(48px, 7vw, 96px);
   padding-top: clamp(36px, 5vw, 64px);
@@ -2646,8 +2651,9 @@ section[id],
   border-top: 1px solid var(--line);
 }
 
-.product-section--compact {
-  padding-block: clamp(24px, 3.5vw, 40px);
+.product-section--compact,
+.product-section:has(.next-product) {
+  padding-block: clamp(20px, 3vw, 32px);
 }
 
 .product-section__head {
