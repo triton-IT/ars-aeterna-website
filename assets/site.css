@@ -644,6 +644,13 @@ ol {
   color: var(--gold);
 }
 
+.button--large {
+  min-height: 52px;
+  padding: 0 24px;
+  gap: 18px;
+  font-size: 12px;
+}
+
 .button--quiet {
   border-color: transparent;
   padding-inline: 0;
@@ -2639,6 +2646,10 @@ section[id],
   border-top: 1px solid var(--line);
 }
 
+.product-section--compact {
+  padding-block: clamp(24px, 3.5vw, 40px);
+}
+
 .product-section__head {
   display: grid;
   grid-template-columns: minmax(120px, 0.24fr) minmax(0, 1fr);
@@ -2828,21 +2839,26 @@ section[id],
 }
 
 .next-product {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 30px;
-  align-items: center;
-  padding: clamp(30px, 5vw, 58px);
-  border: 1px solid var(--line);
-  background:
-    linear-gradient(90deg, rgba(215, 176, 106, 0.05), transparent 48%),
-    var(--card);
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
   text-decoration: none;
 }
 
+.next-product > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+
 .next-product__label {
-  margin-bottom: 10px;
-  color: var(--gold-deep);
+  margin: 0;
+  color: var(--ink-muted);
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -2850,19 +2866,21 @@ section[id],
 }
 
 .next-product__name {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 16px;
-  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  gap: 10px;
+  color: var(--ink);
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
   font-weight: 500;
-  letter-spacing: 0;
+  letter-spacing: 0.025em;
   line-height: 1;
+  text-transform: uppercase;
   transition: color 0.18s var(--ease);
 }
 
 .next-product__mark {
-  width: 34px;
-  height: 34px;
+  width: 22px;
+  height: 22px;
   color: var(--gold-deep);
 }
 
@@ -2871,14 +2889,15 @@ section[id],
 }
 
 .next-product__arrow {
+  margin-left: auto;
   color: var(--ink-muted);
-  font-size: 28px;
+  font-size: 18px;
   transition: color 0.18s var(--ease), transform 0.18s var(--ease);
 }
 
 .next-product:hover .next-product__arrow {
   color: var(--gold-active);
-  transform: translateX(8px);
+  transform: translateX(4px);
 }
 
 /* --------------------------------------------------------------------------
@@ -3524,8 +3543,7 @@ section[id],
   }
 
   .next-product {
-    grid-template-columns: minmax(0, 1fr) 24px;
-    padding: 26px 20px;
+    gap: 12px;
   }
 
   .next-product__mark {
