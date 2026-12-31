@@ -7,8 +7,8 @@
     <meta name="description" content="Politique de confidentialité du site Ars Aeterna : aucun cookie, aucune mesure d’audience, aucune ressource tierce." />
     <meta name="theme-color" content="#090b0f" />
     <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/site.css?v=5" />
-    <script src="assets/site.js" defer></script>
+    <link rel="stylesheet" href="assets/site.css?v=6" />
+    <script src="assets/site.js?v=2" defer></script>
   </head>
   <body id="haut">
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -20,7 +20,33 @@
           <img class="brand__mark" src="assets/logo/ars-aeterna-mark.svg?v=3" alt="" width="28" height="28" aria-hidden="true" /><span class="brand__text"><span class="brand__wordmark">ARS·AETERNA</span><span class="brand__descriptor">Des logiciels pour créer</span></span>
         </a>
         <nav class="nav" id="navigation" aria-label="Navigation principale">
-          <a class="nav__link" href="index.html#suite"><span>01</span>Les logiciels</a>
+          <div class="nav__item nav__item--suite">
+            <button class="nav__link nav__trigger" type="button" aria-expanded="false" aria-controls="submenu-logiciels">
+              <span>01</span>Les logiciels<span class="nav__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="nav__submenu" id="submenu-logiciels">
+              <a class="nav__sublink" href="produits/lux-obscura.html">
+                <span class="nav__sublink-name">Lux Obscura</span>
+                <span class="nav__sublink-kind">Image en mouvement</span>
+              </a>
+              <a class="nav__sublink" href="produits/vox-aetherea.html">
+                <span class="nav__sublink-name">Vox Aetherea</span>
+                <span class="nav__sublink-kind">Son &amp; musique</span>
+              </a>
+              <a class="nav__sublink" href="produits/via-infinita.html">
+                <span class="nav__sublink-name">Via Infinita</span>
+                <span class="nav__sublink-kind">Illustration vectorielle</span>
+              </a>
+              <a class="nav__sublink" href="produits/nix-stellata.html">
+                <span class="nav__sublink-name">Nix Stellata</span>
+                <span class="nav__sublink-kind">Image matricielle</span>
+              </a>
+              <a class="nav__sublink nav__sublink--overview" href="index.html#suite">
+                <span class="nav__sublink-name">Vue d’ensemble</span>
+                <span class="nav__sublink-kind">Les quatre logiciels</span>
+              </a>
+            </div>
+          </div>
           <a class="nav__link" href="index.html#telechargements"><span>02</span>Télécharger</a>
           <a class="nav__link" href="index.html#societe"><span>03</span>L’équipe</a>
           <a class="nav__link" href="index.html#convictions"><span>04</span>Nos principes</a>
@@ -99,34 +125,14 @@
             </a>
             <p class="footer__statement">Quatre logiciels, chacun son métier. Vos idées restent les vôtres.</p>
           </div>
-          <div class="footer__col">
-            <h2>Les logiciels</h2>
-            <ul>
-              <li><a href="produits/lux-obscura.html">Lux Obscura</a></li>
-              <li><a href="produits/vox-aetherea.html">Vox Aetherea</a></li>
-              <li><a href="produits/via-infinita.html">Via Infinita</a></li>
-              <li><a href="produits/nix-stellata.html">Nix Stellata</a></li>
-              <li><a href="index.html#telechargements">Téléchargements</a></li>
-            </ul>
-          </div>
-          <div class="footer__col">
-            <h2>L’équipe</h2>
-            <ul>
-              <li><a href="index.html#societe">Comment on travaille</a></li>
-              <li><a href="index.html#convictions">Nos principes</a></li>
-              <li><a href="index.html#lexique">Le lexique</a></li>
-              <li><a href="index.html#contact">Contact</a></li>
-            </ul>
-          </div>
-          <div class="footer__col">
-            <h2>Informations</h2>
-            <ul>
-              <li><a href="confidentialite.html" aria-current="page">Confidentialité</a></li>
-              <li><a href="mentions-legales.html">Mentions légales</a></li>
-              <li><a href="index.html#suite">Vue d’ensemble</a></li>
-            </ul>
-          </div>
+          <nav class="footer__utility" aria-label="Liens utiles">
+            <a href="index.html#lexique">Le lexique</a>
+            <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+            <a href="mailto:bonjour@ars-aeterna.studio">bonjour@ars-aeterna.studio</a>
+          </nav>
         </div>
+
         <div class="footer__bottom">
           <span>© <span data-year>2026</span> Ars Aeterna</span>
           <span>Des outils pour créer · Sans détour</span>

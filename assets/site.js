@@ -3,15 +3,64 @@
   const root = document.documentElement;
   root.classList.add("js");
 
-  /* Mobile navigation ----------------------------------------------------- */
+  /* Navigation + sous-menu ------------------------------------------------ */
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector("#navigation");
+  const suiteGroups = [...document.querySelectorAll(".nav__item--suite")];
+
+  const setSuiteOpen = (group, open) => {
+    const trigger = group.querySelector(".nav__trigger");
+    group.classList.toggle("is-open", open);
+    if (trigger) trigger.setAttribute("aria-expanded", String(open));
+  };
+
+  const closeSuites = (except) => {
+    suiteGroups.forEach((group) => {
+      if (group !== except) setSuiteOpen(group, false);
+    });
+  };
+
+  suiteGroups.forEach((group) => {
+    const trigger = group.querySelector(".nav__trigger");
+    const submenu = group.querySelector(".nav__submenu");
+    if (!trigger || !submenu) return;
+
+    const hoverCapable = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const desktopNav = window.matchMedia("(min-width: 1201px)");
+
+    trigger.addEventListener("click", () => {
+      const open = trigger.getAttribute("aria-expanded") !== "true";
+      closeSuites(group);
+      setSuiteOpen(group, open);
+    });
+
+    group.addEventListener("mouseenter", () => {
+      if (hoverCapable.matches && desktopNav.matches) setSuiteOpen(group, true);
+    });
+
+    group.addEventListener("mouseleave", () => {
+      if (hoverCapable.matches && desktopNav.matches) setSuiteOpen(group, false);
+    });
+
+    group.addEventListener("focusout", (event) => {
+      if (!group.contains(event.relatedTarget)) setSuiteOpen(group, false);
+    });
+
+    submenu.addEventListener("click", (event) => {
+      if (event.target.closest("a")) setSuiteOpen(group, false);
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".nav__item--suite")) closeSuites();
+  });
 
   if (toggle && nav) {
     const setOpen = (open) => {
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
       nav.classList.toggle("is-open", open);
+      if (!open) closeSuites();
     };
 
     toggle.addEventListener("click", () => {
@@ -24,6 +73,13 @@
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
+        const openSuite = nav.querySelector(".nav__item--suite.is-open");
+        if (openSuite) {
+          const trigger = openSuite.querySelector(".nav__trigger");
+          setSuiteOpen(openSuite, false);
+          trigger?.focus({ preventScroll: true });
+          return;
+        }
         setOpen(false);
         toggle.focus({ preventScroll: true });
       }
