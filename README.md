@@ -63,7 +63,8 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - or champagne `#f5e8bd`, or profond `#d7b06a` ;
 - gris chauds pour le texte secondaire ;
 - angles nets, filets fins, ombres sobres ;
-- `Ars Aeterna` (Capitalis 0.6) pour tous les textes, titres, étiquettes et données ;
+- `Ars Aeterna` (Capitalis 0.7) pour tous les textes, titres, étiquettes et données ;
+- titres composés en capitales Capitalis (esprit inscrit romain), minuscules humanistes réservées au texte courant ;
 - grandes compositions typographiques, or réservé aux accents et aux états ;
 - lettrines enluminées / sobres pour les ouvertures de texte (accueil et fiches produits).
 
@@ -117,6 +118,6 @@ Résumé : le site reste à quatre produits. Opus Universale est un instrument s
 
 ## Licence des polices
 
-La police du site est **Ars Aeterna** (Capitalis 0.6), distribuée sous SIL Open Font License 1.1. Le fichier embarqué est `assets/fonts/ars-aeterna-regular.woff2`, la licence dans `assets/fonts/OFL.txt`.
+La police du site est **Ars Aeterna** (Capitalis 0.7), distribuée sous SIL Open Font License 1.1. Les fichiers embarqués sont `assets/fonts/ars-aeterna-regular.woff2` (texte) et `assets/fonts/ars-aeterna-semibold.woff2` (titres, graisses 500–700), la licence dans `assets/fonts/OFL.txt`.
 
 Les lettrines sont des SVG originaux dérivés des capitales Capitalis ; la feuille de style `assets/lettrines/lettrines.css` fournit les classes `.lettrine`, `.lettrine--a` … `--z` et la variante `.lettrine--sobre`.

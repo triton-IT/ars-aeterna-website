@@ -8,8 +8,16 @@
 
 @font-face {
   font-family: "Ars Aeterna";
-  src: url("fonts/ars-aeterna-regular.woff2?v=2") format("woff2");
+  src: url("fonts/ars-aeterna-regular.woff2?v=3") format("woff2");
   font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ars Aeterna";
+  src: url("fonts/ars-aeterna-semibold.woff2?v=3") format("woff2");
+  font-weight: 500 700;
   font-style: normal;
   font-display: swap;
 }
@@ -578,6 +586,7 @@ ol {
 
 .hero__title span {
   display: block;
+  white-space: nowrap;
 }
 
 .hero__title .dot {
@@ -586,9 +595,9 @@ ol {
 }
 
 .hero__title--poem {
-  font-size: clamp(3.35rem, 6.2vw, 5.6rem);
-  line-height: 0.88;
-  letter-spacing: 0;
+  font-size: clamp(3.05rem, 4.8vw, 4.4rem);
+  line-height: 0.94;
+  letter-spacing: 0.02em;
 }
 
 .hero__lede {
@@ -2947,7 +2956,7 @@ section[id],
   }
 
   .hero__title--poem {
-    font-size: clamp(3.35rem, 6.8vw, 5.6rem);
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
   }
 
   .foundation__grid {
@@ -3088,7 +3097,7 @@ section[id],
   }
 
   .hero__title--poem {
-    font-size: clamp(3.35rem, 12vw, 6rem);
+    font-size: clamp(2.6rem, 8.4vw, 5rem);
   }
 
   .reticle {
@@ -3199,7 +3208,7 @@ section[id],
   }
 
   .hero__title--poem {
-    font-size: clamp(2.6rem, 13vw, 4.4rem);
+    font-size: clamp(1.9rem, 10vw, 3.4rem);
   }
 
   .hero__meta {
@@ -3400,5 +3409,38 @@ section[id],
   .js [data-reveal] {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Titres en Capitalis : capitales romaines pour retrouver l'esprit inscrit
+   -------------------------------------------------------------------------- */
+h1,
+h2,
+h3,
+.hero__title,
+.section-head__title,
+.manifesto__statement,
+.closing__title,
+.page-hero__title,
+.product-section__title,
+.suite__name,
+.catalogue__name,
+.download__name,
+.next-product__name,
+.contact-lead,
+.lexicon__term {
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+@media (max-width: 680px) {
+  .hero__title {
+    letter-spacing: 0.01em;
+  }
+
+  .hero__title--poem {
+    font-size: clamp(1.7rem, 9.2vw, 3.4rem);
+    letter-spacing: 0.012em;
   }
 }
