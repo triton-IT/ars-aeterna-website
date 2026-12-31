@@ -1025,6 +1025,11 @@ ol {
 .section--flush:has(.closing),
 .section--closing {
   padding-block: 0;
+  border-top: 1px solid var(--line);
+}
+
+.section--closing .closing {
+  border-top: 0;
 }
 
 .subsection {
