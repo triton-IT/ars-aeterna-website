@@ -70,37 +70,17 @@
   </g>
 
   <!-- EMBLÈME : CADRE DE VITRUVE SANS LA FIGURE -->
-  <!-- Carré : x 380..820, y 400..840 ; Cercle : centre (600,600), rayon 220 -->
+  <!-- Carré : x 380..820, y 424..864 ; Cercle : centre (600,600), rayon 264 (3/5 du côté), centré à 1/10 du côté au-dessus du centre du carré, tangent à la base du carré -->
   <g fill="none" stroke-linecap="round">
-    <!-- axe et repères de construction -->
-    <g stroke="#f5e8bd" stroke-width="0.9" opacity="0.11">
-      <line x1="600" y1="314" x2="600" y2="900"/>
-      <line x1="308" y1="600" x2="892" y2="600"/>
-    </g>
-
     <!-- carré -->
-    <rect x="380" y="400" width="440" height="440" stroke="url(#goldV)" stroke-width="2.1" filter="url(#soft)" opacity="0.96"/>
+    <rect x="380" y="424" width="440" height="440" stroke="url(#goldV)" stroke-width="2.1" filter="url(#soft)" opacity="0.96"/>
     <!-- cercle -->
-    <circle cx="600" cy="600" r="220" stroke="url(#gold)" stroke-width="2.1" filter="url(#soft)" opacity="0.98"/>
+    <circle cx="600" cy="600" r="264" stroke="url(#gold)" stroke-width="2.1" filter="url(#soft)" opacity="0.98"/>
 
-    <!-- repères de tangence / construction -->
-    <g stroke="#f5e8bd" stroke-width="1.5" opacity="0.65">
-      <!-- cardinal points du cercle -->
-      <line x1="600" y1="368" x2="600" y2="356"/>
-      <line x1="600" y1="832" x2="600" y2="844"/>
-      <line x1="368" y1="600" x2="356" y2="600"/>
-      <line x1="832" y1="600" x2="844" y2="600"/>
-      <!-- coins du carré : petits équerres -->
-      <path d="M368 388 H380 M388 368 V380"/>
-      <path d="M820 388 H832 M812 368 V380"/>
-      <path d="M368 852 H380 M388 872 V860"/>
-      <path d="M820 852 H832 M812 872 V860"/>
-    </g>
-
-    <!-- points d'intersection cercle / haut du carré (y=400) : x = 600 ± sqrt(220²-200²) ≈ 600 ± 91.65 -->
+    <!-- points d'intersection cercle / haut du carré (y=424) : x = 600 ± sqrt(264²-176²) ≈ 600 ± 196.77 -->
     <g fill="#f5e8bd" opacity="0.55">
-      <circle cx="508.35" cy="400" r="2.2"/>
-      <circle cx="691.65" cy="400" r="2.2"/>
+      <circle cx="403.23" cy="424" r="2.2"/>
+      <circle cx="796.77" cy="424" r="2.2"/>
     </g>
   </g>
 

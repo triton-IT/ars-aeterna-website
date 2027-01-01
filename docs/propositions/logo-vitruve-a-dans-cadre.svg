@@ -66,28 +66,14 @@
     <circle cx="410" cy="176" r="0.7" opacity="0.15"/>
   </g>
   <g fill="none" stroke-linecap="round">
-    <g stroke="#f5e8bd" stroke-width="0.9" opacity="0.11">
-      <line x1="600" y1="314" x2="600" y2="900"/>
-      <line x1="308" y1="600" x2="892" y2="600"/>
-    </g>
-    <rect x="380" y="400" width="440" height="440" stroke="url(#goldV)" stroke-width="2.1" filter="url(#soft)" opacity="0.96"/>
-    <circle cx="600" cy="600" r="220" stroke="url(#gold)" stroke-width="2.1" filter="url(#soft)" opacity="0.98"/>
-    <g stroke="#f5e8bd" stroke-width="1.5" opacity="0.65">
-      <line x1="600" y1="368" x2="600" y2="356"/>
-      <line x1="600" y1="832" x2="600" y2="844"/>
-      <line x1="368" y1="600" x2="356" y2="600"/>
-      <line x1="832" y1="600" x2="844" y2="600"/>
-      <path d="M368 388 H380 M388 368 V380"/>
-      <path d="M820 388 H832 M812 368 V380"/>
-      <path d="M368 852 H380 M388 872 V860"/>
-      <path d="M820 852 H832 M812 872 V860"/>
-    </g>
+    <rect x="380" y="424" width="440" height="440" stroke="url(#goldV)" stroke-width="2.1" filter="url(#soft)" opacity="0.96"/>
+    <circle cx="600" cy="600" r="264" stroke="url(#gold)" stroke-width="2.1" filter="url(#soft)" opacity="0.98"/>
     <g fill="#f5e8bd" opacity="0.55">
-      <circle cx="508.35" cy="400" r="2.2"/>
-      <circle cx="691.65" cy="400" r="2.2"/>
+      <circle cx="403.23" cy="424" r="2.2"/>
+      <circle cx="796.77" cy="424" r="2.2"/>
     </g>
   </g>
-  <text x="600" y="832" text-anchor="middle" class="a" fill="url(#goldV)" filter="url(#glow)">A</text>
+  <text x="600" y="856" text-anchor="middle" class="a" fill="url(#goldV)" filter="url(#glow)">A</text>
   <text x="605" y="1012" text-anchor="middle" class="wordmark" fill="url(#gold)" filter="url(#glow)">ARS·AETERNA</text>
   <text x="600" y="1058" text-anchor="middle" class="desc" fill="#8f9197" opacity="0.88">SOCIÉTÉ DÉDIÉE À LA CRÉATION</text>
   <rect x="360" y="1104" width="480" height="1.4" fill="url(#rule)"/>

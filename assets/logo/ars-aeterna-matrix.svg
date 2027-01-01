@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-labelledby="t d">
   <title id="t">Emblème Ars Aeterna</title>
-  <desc id="d">Le cadre de Vitruve sans la figure : un carré et un cercle d’or décalés, avec leurs repères de construction. Le centre est vide.</desc>
+  <desc id="d">Le cadre de Vitruve sans la figure : un carré et un cercle d’or aux proportions de Vitruve, le cercle tangent à la base du carré. Le centre est vide.</desc>
   <defs>
     <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#fff6da"/>
@@ -14,25 +14,12 @@
     </linearGradient>
   </defs>
   <g fill="none" stroke-linecap="round">
-    <g stroke="#f5e8bd" stroke-width="1" opacity="0.14">
-      <line x1="240" y1="34" x2="240" y2="454"/>
-      <line x1="40" y1="245" x2="440" y2="245"/>
-    </g>
-    <rect x="70" y="90" width="340" height="340" stroke="url(#goldV)" stroke-width="2.6"/>
-    <circle cx="240" cy="245" r="170" stroke="url(#goldH)" stroke-width="2.6"/>
-    <g stroke="#f5e8bd" stroke-width="1.8" opacity="0.62">
-      <line x1="240" y1="63" x2="240" y2="75"/>
-      <line x1="240" y1="415" x2="240" y2="427"/>
-      <line x1="58" y1="245" x2="70" y2="245"/>
-      <line x1="410" y1="245" x2="422" y2="245"/>
-      <path d="M58 90 H70 M70 78 V90"/>
-      <path d="M410 90 H422 M410 78 V90"/>
-      <path d="M58 430 H70 M70 430 V442"/>
-      <path d="M410 430 H422 M410 430 V442"/>
-    </g>
+    <!-- Cadre de Vitruve : carré 340 × 340 (x 70..410, y 104..444) ; cercle de rayon 3/5 du côté (204) centré en (240, 240), soit 1/10 du côté au-dessus du centre du carré, tangent à la base du carré. -->
+    <rect x="70" y="104" width="340" height="340" stroke="url(#goldV)" stroke-width="2.6"/>
+    <circle cx="240" cy="240" r="204" stroke="url(#goldH)" stroke-width="2.6"/>
     <g fill="#f5e8bd" opacity="0.52">
-      <circle cx="170.18" cy="90" r="2.2"/>
-      <circle cx="309.82" cy="90" r="2.2"/>
+      <circle cx="87.95" cy="104" r="2.2"/>
+      <circle cx="392.05" cy="104" r="2.2"/>
     </g>
   </g>
 </svg>
