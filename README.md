@@ -1,6 +1,6 @@
 # Ars Aeterna — site
 
-Site public d’Ars Aeterna, société dédiée à la création.
+Site public d’Ars Aeterna, dédié à la création.
 
 Le site présente **quatre produits**, quatre territoires et une même exigence :
 
@@ -68,7 +68,7 @@ L’identité est tirée du dépôt `ars-aeterna-design-system` :
 - grandes compositions typographiques, or réservé aux accents et aux états ;
 - lettrines enluminées / sobres pour les ouvertures de texte (accueil et fiches produits).
 
-Le logo officiel reprend les proportions du cadre de l’Homme de Vitruve — un carré et un cercle d’or, le cercle ayant un rayon de 3/5 du côté du carré, son centre placé à 1/10 du côté au-dessus de celui du carré et tangent à la base de celui-ci — et renferme un **double A** en miroir vertical, contenu dans le carré et dans le cercle, dont les pieds du A renversé sont posés sur le bord intérieur du haut du carré : le A renversé en haut évoque des bras levés, le A du bas des jambes, et les deux initiales disent *Ars Aeterna*. Le cadre vide est conservé comme **matrice de marque** pour les contenus et déclinaisons. Le même emblème est repris pour la marque de l’en-tête et du pied de page ainsi que pour le favicon (sur fond anthracite). Le wordmark `ARS·AETERNA` et toute la typographie du site sont composés en **Ars Aeterna** (SIL OFL), la police de marque. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de produit n’a été redessiné.
+Le logo officiel reprend les proportions du cadre de l’Homme de Vitruve — un carré et un cercle d’or, le cercle ayant un rayon de 3/5 du côté du carré, son centre placé à 1/10 du côté au-dessus de celui du carré et tangent à la base de celui-ci — et renferme un **double A** en miroir vertical, traité en biseau marqué (liseré clair et ombre à l’intérieur de la lettre), contenu dans le carré et dans le cercle, dont les pieds du A renversé sont posés sur le bord intérieur du haut du carré : le A renversé en haut évoque des bras levés, le A du bas des jambes, et les deux initiales disent *Ars Aeterna*. Le cadre vide est conservé comme **matrice de marque** pour les contenus et déclinaisons. Le même emblème est repris pour la marque de l’en-tête et du pied de page ainsi que pour le favicon (sur fond anthracite). Le wordmark `ARS·AETERNA` et toute la typographie du site sont composés en **Ars Aeterna** (SIL OFL), la police de marque. Les icônes des quatre produits sont les icônes officielles des applications ; aucun symbole de produit n’a été redessiné.
 
 La charte complète est dans `ars-aeterna-design-system/docs/charte-ui.md` et les tokens dans `ars-aeterna-design-system/packages/design-system/src/tokens/tokens.css`.
 

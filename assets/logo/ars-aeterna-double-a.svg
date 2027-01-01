@@ -12,7 +12,18 @@
       <stop offset="48%" stop-color="#fff6da"/>
       <stop offset="100%" stop-color="#d7b06a"/>
     </linearGradient>
-    <path id="a" d="M359 714 655 6H570L339 619ZM144 73Q137 53 142.0 39.0Q147 25 158.5 17.5Q170 10 182 10H191V0H-10V10Q-10 10 -5.5 10.0Q-1 10 -1 10Q22 10 46.5 24.5Q71 39 87 73ZM359 714 368 644 117 3H57L313 611Q313 611 318.5 623.5Q324 636 331.5 654.0Q339 672 344.5 689.0Q350 706 350 714ZM500 273V243H187V273ZM545 73H627Q642 39 667.0 24.5Q692 10 715 10Q715 10 719.0 10.0Q723 10 723 10V0H498V10H507Q526 10 541.0 26.5Q556 43 545 73Z"/>
+    <path id="a" d="M359.0 714.0H350.0Q350.0 706.0 344.5 689.0Q339.0 672.0 331.5 654.0Q324.0 636.0 318.5 623.5L313.0 611.0L83.6034927368164 66.18328857421875Q68.46900177001953 37.5020637512207 46.5 24.5Q22.0 10.0 -1.0 10.0H-10.0V0.0H191.0V10.0H182.0Q170.0 10.0 158.5 17.5Q147.0 25.0 142.0 39.0Q137.68653869628906 51.077674865722656 142.30392456054688 67.62077331542969L210.97816467285156 243.0H480.6900634765625L546.8600463867188 67.40603637695312Q554.5708618164062 41.42796325683594 541.0 26.5Q526.0 10.0 507.0 10.0H498.0V0.0H723.0V10.0H715.0Q692.0 10.0 667.0 24.5Q642.0 39.0 627.0 73.0H626.9887084960938ZM222.72543334960938 273.0 348.4210510253906 593.9995727539062 469.3849792480469 273.0H222.72543334960938Z"/>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="140" y1="95" x2="350" y2="445">
+      <stop offset="0%" stop-color="#fffdf2"/>
+      <stop offset="28%" stop-color="#f9edc9"/>
+      <stop offset="52%" stop-color="#dcb873"/>
+      <stop offset="78%" stop-color="#9c7335"/>
+      <stop offset="100%" stop-color="#6d4d20"/>
+    </linearGradient>
+    <clipPath id="clipA">
+      <use href="#a" transform="translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>
+      <use href="#a" transform="translate(0 529.436) scale(1 -1) translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>
+    </clipPath>
   </defs>
   <g fill="none" stroke-linecap="round">
     <!-- Cadre de Vitruve : carré 340 × 340 (x 70..410, y 104..444) ; cercle de rayon 3/5 du côté (204) centré en (240, 240), soit 1/10 du côté au-dessus du centre du carré, tangent à la base du carré. -->
@@ -23,8 +34,14 @@
       <circle cx="392.05" cy="104" r="2.2"/>
     </g>
   </g>
-  <!-- Double A : les pieds du A renversé sont posés sur le bord intérieur du haut du carré ; l'ensemble reste contenu dans le carré et le cercle -->
+  <!-- Double A : les pieds du A renversé sont posés sur le bord intérieur du haut du carré ; l'ensemble reste contenu dans le carré et le cercle. Biseau marqué tracé à l'intérieur de la lettre. -->
   <g fill="url(#goldV)">
+    <use href="#a" transform="translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>
+    <g transform="translate(0 529.436) scale(1 -1)">
+      <use href="#a" transform="translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>
+    </g>
+  </g>
+  <g clip-path="url(#clipA)" fill="none" stroke="url(#bevel)" stroke-width="6.4" stroke-linejoin="round">
     <use href="#a" transform="translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>
     <g transform="translate(0 529.436) scale(1 -1)">
       <use href="#a" transform="translate(160.403 424.136) scale(0.2232745 -0.2232745)"/>

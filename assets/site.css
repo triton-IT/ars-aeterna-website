@@ -295,8 +295,6 @@ ol {
   z-index: 90;
   border-bottom: 1px solid var(--line);
   background: color-mix(in srgb, var(--bg-bottom) 82%, transparent);
-  backdrop-filter: blur(16px) saturate(110%);
-  -webkit-backdrop-filter: blur(16px) saturate(110%);
 }
 
 .site-header__inner {
@@ -965,16 +963,13 @@ ol {
   padding: clamp(26px, 4vw, 48px);
   overflow: hidden;
   border: 1px solid rgba(118, 126, 139, 0.28);
-  background:
-    radial-gradient(circle at 50% 42%, rgba(245, 232, 189, 0.08), transparent 58%),
-    linear-gradient(160deg, #15181d 0%, #090b0f 90%);
+  background: linear-gradient(160deg, #15181d 0%, #090b0f 90%);
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
 }
 
 .hero-mark__emblem {
   width: min(76%, 340px);
   height: auto;
-  filter: drop-shadow(0 0 24px rgba(215, 176, 106, 0.12));
 }
 
 .hero-mark__caption {
@@ -2017,7 +2012,6 @@ section[id],
   width: 44%;
   height: 44%;
   color: var(--gold);
-  filter: drop-shadow(0 0 24px rgba(215, 176, 106, 0.14));
 }
 
 .sigil__text {
@@ -3148,8 +3142,6 @@ section[id],
     padding: 10px var(--pad) 22px;
     border-bottom: 1px solid var(--line);
     background: var(--bg-bottom);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
   }
 
   .nav.is-open {
@@ -3253,8 +3245,6 @@ section[id],
     padding: 10px var(--pad) 22px;
     border-bottom: 1px solid var(--line);
     background: var(--bg-bottom);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
   }
 
   .nav.is-open {

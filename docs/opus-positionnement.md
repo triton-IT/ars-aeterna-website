@@ -182,7 +182,7 @@ Si Opus trouve son public, la collection peut s’élargir (Opus, VIE, presets, 
 
 ### La règle de marque
 
-- **Ars Aeterna** est la société dédiée à la création, la marque commune.
+- **Ars Aeterna** est dédiée à la création, la marque commune.
 - **La suite** est l’ensemble des quatre produits-territoires.
 - **Opus Universale** est un instrument satellite, éventuellement sous la collection « Instruments Ars Aeterna ».
 - **VIE** ne doit pas être exposé publiquement en parallèle d’Opus tant que la différence n’est pas claire. Un seul nom public à la fois.
